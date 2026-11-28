@@ -52,6 +52,8 @@ nav.sections a:hover{color:var(--fg)}
 nav.sections{align-items:center}
 nav.sections .myteam{display:inline-flex;align-items:center;gap:8px;margin-right:6px;padding:6px 14px 6px 6px;border:1.5px solid var(--accent);border-radius:999px;background:color-mix(in srgb, var(--accent) 12%, transparent);color:var(--fg);font:inherit;font-weight:600;white-space:nowrap;cursor:pointer;text-decoration:none;}
 nav.sections .myteam .crest{width:26px;height:26px;font-size:10px}
+nav.sections .tsheet{display:inline-flex;align-items:center;margin-left:8px;padding:6px 14px;min-height:40px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;white-space:nowrap;gap:6px}
+@media (max-width:560px){ nav.sections .tsheet{width:40px;height:40px;padding:0;justify-content:center;margin-left:6px} nav.sections .tsheet span{display:none} nav.sections .myteam.c{padding:6px;gap:0;font-size:0} nav.sections .myteam.c .crest{font-size:10px} }
 nav.sections .myteam:hover{background:color-mix(in srgb, var(--accent) 22%, transparent)}
 main{display:flex;flex-direction:column;gap:32px;padding-block:24px 56px}
 .eyebrow{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
@@ -1748,7 +1750,9 @@ function renderView() {
   document.getElementById('title').textContent = comp.name;
   track('view/' + slug(comp.name), comp.name);
   const myTeam = mine ? `<button type="button" class="myteam" style="--tc:${crestCol(mine)}" data-team="${esc(mine)}" data-track="my-team" aria-label="My team: ${esc(mine)}">${crest(mine)}My team</button>` : '<button type="button" class="myteam pick" data-pick>Pick your team</button>';
-  document.getElementById('secnav').innerHTML = myTeam;
+  // Team sheet app (Hashtag United U16 only): opens inside Touchline, no second icon needed
+  const tsheet = BRAND.code === 'EJA' && AGE === 'U16' && mine === 'Hashtag United' ? '<a class="tsheet" href="teamsheet/" data-track="team-sheet" aria-label="Team sheet"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg><span>Team sheet</span></a>' : '';
+  document.getElementById('secnav').innerHTML = (tsheet ? myTeam.replace('class="myteam"', 'class="myteam c"') : myTeam) + tsheet;
   if (isCup) { if (!county) renderCup(comp); }
   else { renderLatest(comp.results, cupResultsFor(view)); renderPicks(); renderTable(); }
   renderMini();

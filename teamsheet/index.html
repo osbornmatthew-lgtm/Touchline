@@ -28,6 +28,7 @@ button{cursor:pointer}
 .app{max-width:1560px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
 .tl{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:12px max(16px,env(safe-area-inset-left,0px));margin-top:-16px}
 .tl .brand{display:flex;align-items:baseline;gap:10px;color:var(--ink);max-width:1560px;margin:0 auto}
+.tl .back{font-family:var(--display);font-weight:700;font-size:30px;line-height:1;color:var(--accent);border:0!important;padding:0!important;margin-right:-4px}
 .tl .mark{height:24px;width:auto;flex:none;position:relative;top:4px}
 .tl b{font-family:var(--display);font-weight:800;font-size:28px;line-height:1;letter-spacing:.02em;text-transform:uppercase}
 .tl span{font-family:var(--display);font-weight:600;font-size:28px;line-height:1;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);border-left:2px solid var(--ink-2);padding-left:10px}
@@ -173,7 +174,7 @@ textarea.copyfall{width:100%;min-height:160px;font:12px/1.4 ui-monospace,monospa
 </style>
 
 <div class="app">
-  <header class="tl"><div class="brand"><svg class="mark" viewBox="12 6 78 92" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 6H36L90 80H12Z M24 18H29.9L66.4 68H24Z"/><path fill="#C9F24A" d="M12 86H90V98H12Z"/></svg><b>Touchline</b><span>Team sheet</span></div></header>
+  <header class="tl"><a class="brand" href="../" aria-label="Back to Touchline tables" style="text-decoration:none"><span class="back" aria-hidden="true">‹</span><svg class="mark" viewBox="12 6 78 92" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 6H36L90 80H12Z M24 18H29.9L66.4 68H24Z"/><path fill="#C9F24A" d="M12 86H90V98H12Z"/></svg><b>Touchline</b><span>Team sheet</span></a></header>
   <div class="club-band" id="brandbar"></div>
   <div class="topbar">
     <div style="display:flex;gap:8px;align-items:center"><span class="lbl">Pitches</span><div class="seg" id="pcount"></div></div>
