@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:31154363@touchline-eja-u14
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261202T103145Z
 SUMMARY:West Essex v Cockfosters
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T114000
@@ -37,7 +37,7 @@ URL:https://fulltime.thefa.com/displayFixture.html?id=31154363
 END:VEVENT
 BEGIN:VEVENT
 UID:31187525@touchline-eja-u14
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261202T103145Z
 SUMMARY:Cheshunt v Cockfosters
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
@@ -49,7 +49,7 @@ URL:https://fulltime.thefa.com/displayFixture.html?id=31187525
 END:VEVENT
 BEGIN:VEVENT
 UID:31230538@touchline-eja-u14
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261202T103145Z
 SUMMARY:Cockfosters v Cheshunt
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
@@ -58,18 +58,19 @@ DESCRIPTION:U14 Orange league. Kick-off time not published yet. Check FA F
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230538
 END:VEVENT
 BEGIN:VEVENT
-UID:31161236@touchline-eja-u14
-DTSTAMP:20261123T081410Z
-SUMMARY:Ryan v Cockfosters (Peter Cline Trophy)
-DTSTART;TZID=Europe/London:20261126T191500
-DTEND;TZID=Europe/London:20261126T205500
-LOCATION:Peter May\, E17 4HR
-DESCRIPTION:Peter Cline Trophy. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31161236
+UID:31243262@touchline-eja-u14
+DTSTAMP:20261202T103145Z
+SUMMARY:Real Bedford v Cockfosters (Peter Cline Trophy)
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:Bedford Academy\, Mile Road\, Bedford MK42 9TR
+DESCRIPTION:Peter Cline Trophy. Kick-off time not published yet. Check FA 
+ Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31243262
 END:VEVENT
 BEGIN:VEVENT
 UID:31216723@touchline-eja-u14
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261202T103145Z
 SUMMARY:Cockfosters v Sporting CP London (London Under 14 Boys Sunday Cup)
 DTSTART;TZID=Europe/London:20261213T101000
 DTEND;TZID=Europe/London:20261213T115000
