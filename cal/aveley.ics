@@ -25,47 +25,66 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167390@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Heybridge Swifts v Aveley
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
- n\, Essex CM9 8FJ
+UID:31165479@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Aveley v Grays Athletic
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
+ ndon RM15 4UA
+DESCRIPTION:U16 Yellow league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31165479
+END:VEVENT
+BEGIN:VEVENT
+UID:31270106@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Aveley v Benfleet
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167390
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270106
+END:VEVENT
+BEGIN:VEVENT
+UID:31270138@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Aveley v Hashtag United
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270138
 END:VEVENT
 BEGIN:VEVENT
 UID:31191153@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Canvey Island v Aveley
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31191153
 END:VEVENT
 BEGIN:VEVENT
-UID:31165479@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Aveley v Grays Athletic
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31270150@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Concord Rangers v Aveley
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165479
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270150
 END:VEVENT
 BEGIN:VEVENT
-UID:31187879@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:West Essex v Aveley (Essex Cassels U16 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Wadham Lodge Sports Ground (Match Day Centres)\, Wadham Lodge Spo
- rts Ground Brookscroft Road\, London E17 4JP
+UID:31282063@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Bowers & Pitsea v Aveley (Essex Cassels U16 Cup)
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Len Salmon Stadium (Bowers and Pitsea FC)\, Crown Avenue\, Pitsea
+ \, Basildon\, Essex SS13 2BE
 DESCRIPTION:Essex Cassels U16 Cup. Kick-off time not published yet. Check 
  FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187879
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282063
 END:VEVENT
 END:VCALENDAR

@@ -25,37 +25,39 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166876@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Norsemen v BSC
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-DESCRIPTION:U15 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166876
+UID:31281504@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Wingate & Finchley v Norsemen
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281504
 END:VEVENT
 BEGIN:VEVENT
-UID:31190913@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+UID:31281508@touchline-eja-u15
+DTSTAMP:20261220T093826Z
 SUMMARY:Hertford Heath v Norsemen
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190913
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281508
 END:VEVENT
 BEGIN:VEVENT
-UID:31190899@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Norsemen v London Lions
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31281521@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:BSC v Norsemen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190899
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281521
 END:VEVENT
 BEGIN:VEVENT
 UID:31192960@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Whetstone Wanderers v Norsemen (Middlesex FA Under-15 Cup)
 DTSTART;TZID=Europe/London:20270124T103000
 DTEND;TZID=Europe/London:20270124T121000

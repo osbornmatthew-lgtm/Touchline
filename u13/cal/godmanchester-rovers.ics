@@ -25,52 +25,82 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153371@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Godmanchester Rovers v Eynesbury Rovers
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-DESCRIPTION:U13 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153371
-END:VEVENT
-BEGIN:VEVENT
-UID:31212821@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Godmanchester Rovers v St Ives Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212821
-END:VEVENT
-BEGIN:VEVENT
-UID:31188001@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:St Ives Town v Godmanchester Rovers
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188001
-END:VEVENT
-BEGIN:VEVENT
-UID:31230941@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+UID:31269819@touchline-eja-u13
+DTSTAMP:20261220T093714Z
 SUMMARY:Godmanchester Rovers v Histon
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230941
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269819
 END:VEVENT
 BEGIN:VEVENT
-UID:31219781@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Parkside Athletic v Godmanchester Rovers (County Youth U13 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:31270057@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Saffron Walden v Godmanchester Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270057
+END:VEVENT
+BEGIN:VEVENT
+UID:31272577@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Godmanchester Rovers v Eynesbury Rovers
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272577
+END:VEVENT
+BEGIN:VEVENT
+UID:31274905@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Eynesbury Rovers v Godmanchester Rovers
+DTSTART;TZID=Europe/London:20270207T103000
+DTEND;TZID=Europe/London:20270207T121000
+DESCRIPTION:U13 Blue league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274905
+END:VEVENT
+BEGIN:VEVENT
+UID:31278706@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Godmanchester Rovers v Saffron Walden
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278706
+END:VEVENT
+BEGIN:VEVENT
+UID:31278718@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Royston Town v Godmanchester Rovers
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278718
+END:VEVENT
+BEGIN:VEVENT
+UID:31278724@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Godmanchester Rovers v Cambridge City
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278724
+END:VEVENT
+BEGIN:VEVENT
+UID:31260484@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:St Ives Town v Godmanchester Rovers (County Youth U13 Cup)
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 DESCRIPTION:County Youth U13 Cup. Kick-off time not published yet. Check F
  A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31219781
+URL:https://fulltime.thefa.com/displayFixture.html?id=31260484
 END:VEVENT
 END:VCALENDAR

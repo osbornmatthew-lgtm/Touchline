@@ -25,25 +25,79 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31188154@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Takeley v Bowers & Pitsea
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31270006@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Witham Town v Takeley
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270006
+END:VEVENT
+BEGIN:VEVENT
+UID:31270098@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Chelmsford City v Takeley
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270098
+END:VEVENT
+BEGIN:VEVENT
+UID:31271833@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Takeley v AFC Pegasus Colchester
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
  rlow\, Essex CM17 9LX
 DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188154
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271833
 END:VEVENT
 BEGIN:VEVENT
-UID:31211486@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Takeley v Heybridge Swifts (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211486
+UID:31274926@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Bowers & Pitsea v Takeley
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Len Salmon Stadium (Bowers and Pitsea FC)\, Crown Avenue\, Pitsea
+ \, Basildon\, Essex SS13 2BE
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274926
+END:VEVENT
+BEGIN:VEVENT
+UID:31282399@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Billericay Town v Takeley
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Billericay Town FC (New Lodge)\, Blunts Wall Road\, Billericay\, 
+ Essex CM12 9SA
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282399
+END:VEVENT
+BEGIN:VEVENT
+UID:31282406@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Heybridge Swifts v Takeley
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282406
+END:VEVENT
+BEGIN:VEVENT
+UID:31282407@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Sudbury Sports v Takeley
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282407
 END:VEVENT
 END:VCALENDAR

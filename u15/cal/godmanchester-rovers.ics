@@ -25,33 +25,49 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166797@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Soham Town Rangers v Godmanchester Rovers
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Soham Town Rangers Football Club\, Julius Martin Lane\, Soham\, E
- ly\, Cambridgeshire CB7 5EQ
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166797
-END:VEVENT
-BEGIN:VEVENT
-UID:31166837@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Eynesbury Rovers v Godmanchester Rovers
-DTSTART;TZID=Europe/London:20261206T103000
-DTEND;TZID=Europe/London:20261206T121000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166837
-END:VEVENT
-BEGIN:VEVENT
-UID:30863775@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Newmarket Town v Godmanchester Rovers
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31283724@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Godmanchester Rovers v Eynesbury Rovers
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Godmanchester Rovers FC\, Godmanchester Rovers FC The Peter Hodso
+ n Community Ground\, Bearscroft Lane\, Godmanchester\, Cambridgeshire PE29
+  2LQ
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30863775
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283724
+END:VEVENT
+BEGIN:VEVENT
+UID:31283733@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Godmanchester Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283733
+END:VEVENT
+BEGIN:VEVENT
+UID:31283760@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Godmanchester Rovers v Yaxley
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Godmanchester Rovers FC\, Godmanchester Rovers FC The Peter Hodso
+ n Community Ground\, Bearscroft Lane\, Godmanchester\, Cambridgeshire PE29
+  2LQ
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283760
+END:VEVENT
+BEGIN:VEVENT
+UID:31297596@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Godmanchester Rovers (County Youth U15 Cup)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:County Youth U15 Cup. Kick-off time not published yet. Check F
+ A Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31297596
 END:VEVENT
 END:VCALENDAR

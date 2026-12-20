@@ -25,38 +25,69 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166309@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Takeley v Harlow Town
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
- rlow\, Essex CM17 9LX
+UID:31030008@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Haverhill Rovers EJA v Harlow Town
+DTSTART;TZID=Europe/London:20261220T103000
+DTEND;TZID=Europe/London:20261220T121000
+LOCATION:The New Croft\, Chalkstone Way\, Haverhill\, Suffolk CB9 0BW
 DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166309
+URL:https://fulltime.thefa.com/displayFixture.html?id=31030008
+END:VEVENT
+BEGIN:VEVENT
+UID:31277654@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:AFC Pegasus Colchester v Harlow Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
+ ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
+DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277654
 END:VEVENT
 BEGIN:VEVENT
 UID:31166930@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Harlow Town v AFC Sudbury
-DTSTART;TZID=Europe/London:20261206T143000
-DTEND;TZID=Europe/London:20261206T161000
+DTSTART;TZID=Europe/London:20270117T100000
+DTEND;TZID=Europe/London:20270117T114000
 DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31166930
 END:VEVENT
 BEGIN:VEVENT
-UID:31030008@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Haverhill Rovers EJA v Harlow Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31277666@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Harlow Town v Heybridge Swifts
+DTSTART;TZID=Europe/London:20270124T100000
+DTEND;TZID=Europe/London:20270124T114000
+DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277666
+END:VEVENT
+BEGIN:VEVENT
+UID:31279899@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Harlow Town v Takeley
+DTSTART;TZID=Europe/London:20270131T100000
+DTEND;TZID=Europe/London:20270131T114000
+DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279899
+END:VEVENT
+BEGIN:VEVENT
+UID:31166309@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Takeley v Harlow Town
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
+ rlow\, Essex CM17 9LX
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31030008
+URL:https://fulltime.thefa.com/displayFixture.html?id=31166309
 END:VEVENT
 BEGIN:VEVENT
 UID:31211704@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Billericay Town v Harlow Town (Essex Rosser U15 Cup)
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207

@@ -25,36 +25,67 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153351@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Stowmarket Town v Bury Town
-DTSTART;TZID=Europe/London:20261129T121500
-DTEND;TZID=Europe/London:20261129T135500
+UID:31269152@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Needham Market v Stowmarket Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269152
+END:VEVENT
+BEGIN:VEVENT
+UID:31269802@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Woodbridge Town v Stowmarket Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269802
+END:VEVENT
+BEGIN:VEVENT
+UID:31270040@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Stowmarket Town v Ipswich Wanderers
+DTSTART;TZID=Europe/London:20270124T123000
+DTEND;TZID=Europe/London:20270124T141000
 LOCATION:Stowmarket High School\, Onehouse Road\, Stowmarket\, Suffolk IP1
  4 1QR
 DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153351
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270040
 END:VEVENT
 BEGIN:VEVENT
-UID:31212799@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Stowmarket Town v Felixstowe & Walton United
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Greens Meadow Ground\, Stowmarket Town F C Bury Road\, Stowmarket
- \, Suffolk IP14 1JQ
-DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212799
+UID:31272544@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Stowmarket Town v Mildenhall Town
+DTSTART;TZID=Europe/London:20270131T123000
+DTEND;TZID=Europe/London:20270131T141000
+LOCATION:Stowmarket High School\, Onehouse Road\, Stowmarket\, Suffolk IP1
+ 4 1QR
+DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272544
 END:VEVENT
 BEGIN:VEVENT
-UID:31187982@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Wroxham v Stowmarket Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31273518@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Dereham Town v Stowmarket Town
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187982
+URL:https://fulltime.thefa.com/displayFixture.html?id=31273518
+END:VEVENT
+BEGIN:VEVENT
+UID:31278688@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Leiston v Stowmarket Town
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Kesgrave High School\, Main Road\, Kesgrave\, Ipswich\, Suffolk I
+ P5 2PB
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278688
 END:VEVENT
 END:VCALENDAR

@@ -25,46 +25,119 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153437@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Concord Rangers v Aveley
-DTSTART;TZID=Europe/London:20261129T123000
-DTEND;TZID=Europe/London:20261129T141000
-LOCATION:Goals (Southend)\, 224 Chase High School Prittlewell Chase\, West
- cliff-On-Sea SS0 0RT
+UID:31231264@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Aveley
+DTSTART;TZID=Europe/London:20261220T110000
+DTEND;TZID=Europe/London:20261220T124000
+LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
+ ssex SS6 9DT
 DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153437
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231264
 END:VEVENT
 BEGIN:VEVENT
-UID:31188137@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley v May & Baker
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31269948@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Tilbury v Aveley
+DTSTART;TZID=Europe/London:20270117T121500
+DTEND;TZID=Europe/London:20270117T135500
+LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
+  RM16 6DN
+DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269948
+END:VEVENT
+BEGIN:VEVENT
+UID:31270083@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Aveley v Southend Manor
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
  ndon RM15 4UA
 DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188137
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270083
 END:VEVENT
 BEGIN:VEVENT
-UID:31231264@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Rayleigh Town v Aveley
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31274919@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Aveley v Leigh Ramblers
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
+ ndon RM15 4UA
 DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231264
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274919
 END:VEVENT
 BEGIN:VEVENT
-UID:31210702@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Chelmsford City v Aveley (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31282198@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hullbridge Sports v Aveley
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282198
+END:VEVENT
+BEGIN:VEVENT
+UID:31282209@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Grays Athletic v Aveley
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
+  RM16 6DN
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282209
+END:VEVENT
+BEGIN:VEVENT
+UID:31282214@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Aveley v Concord Rangers
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
+ ndon RM15 4UA
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282214
+END:VEVENT
+BEGIN:VEVENT
+UID:31282382@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Aveley v CSM London
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
+ ndon RM15 4UA
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282382
+END:VEVENT
+BEGIN:VEVENT
+UID:31282388@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Leigh Ramblers v Aveley
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+LOCATION:The Len Forge Centre\, Eastwoodbury Lane\, Southend-On-Sea SS2 6U
+ H
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282388
+END:VEVENT
+BEGIN:VEVENT
+UID:31264872@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Springfield v Aveley (Essex Cordell U13 Cup)
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Anglia Ruskin University (Writtle Sports Ground)\, Fox Burrows La
+ ne\, Writtle\, Chelmsford\, Essex CM1 3SS
 DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
  FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31210702
+URL:https://fulltime.thefa.com/displayFixture.html?id=31264872
 END:VEVENT
 END:VCALENDAR

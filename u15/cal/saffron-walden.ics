@@ -25,31 +25,11 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166798@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:St Ives Town v Saffron Walden
-DTSTART;TZID=Europe/London:20261129T123000
-DTEND;TZID=Europe/London:20261129T141000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166798
-END:VEVENT
-BEGIN:VEVENT
-UID:31166839@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Soham Town Rangers v Saffron Walden
-DTSTART;TZID=Europe/London:20261206T140000
-DTEND;TZID=Europe/London:20261206T154000
-LOCATION:Soham Village College\, Sand Street\, Soham\, Ely\, Cambridgeshir
- e CB7 5AA
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166839
-END:VEVENT
-BEGIN:VEVENT
 UID:31190844@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Yaxley v Saffron Walden
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Apg Park\, Yaxley Football Club Leading Drove\, Yaxley\, Cambridg
  eshire PE7 3NA
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
@@ -57,8 +37,31 @@ DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
 URL:https://fulltime.thefa.com/displayFixture.html?id=31190844
 END:VEVENT
 BEGIN:VEVENT
+UID:31283731@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Saffron Walden v Cambridge City
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Lime Avenue Playing Fields\, Lime Avenue\, Saffron Walden\, Essex
+  CB10 2DL
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283731
+END:VEVENT
+BEGIN:VEVENT
+UID:31166839@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Soham Town Rangers v Saffron Walden
+DTSTART;TZID=Europe/London:20270131T140000
+DTEND;TZID=Europe/London:20270131T154000
+LOCATION:Soham Village College\, Sand Street\, Soham\, Ely\, Cambridgeshir
+ e CB7 5AA
+DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31166839
+END:VEVENT
+BEGIN:VEVENT
 UID:31181197@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Ware v Saffron Walden (Peter Peters Shield)
 DTSTART;TZID=Europe/London:20261202T194500
 DTEND;TZID=Europe/London:20261202T212500
@@ -66,15 +69,5 @@ LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
  UQ
 DESCRIPTION:Peter Peters Shield. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31181197
-END:VEVENT
-BEGIN:VEVENT
-UID:31211225@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Ridgeway Rovers v Saffron Walden (Essex Rosser U15 Cup)
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-LOCATION:Peter May Sports Centre\, Wadham Road\, London E17 4HR
-DESCRIPTION:Essex Rosser U15 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211225
 END:VEVENT
 END:VCALENDAR

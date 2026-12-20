@@ -25,35 +25,70 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153395@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Leighton Town v Arlesey Town
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:31269854@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Arlesey Town v Bovingdon
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Arlesey Recreation Ground\, Recreation Ground High Street\, Arles
+ ey SG15 6SN
 DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153395
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269854
 END:VEVENT
 BEGIN:VEVENT
-UID:31212779@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Dunstable v Arlesey Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212779
+UID:31270065@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Baldock Town v Arlesey Town
+DTSTART;TZID=Europe/London:20270124T104500
+DTEND;TZID=Europe/London:20270124T122500
+DESCRIPTION:U13 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270065
 END:VEVENT
 BEGIN:VEVENT
-UID:31188023@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Bovingdon v Arlesey Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Bovingdon Football Club\, Football Ground Green Lane\, Hemel Hemp
- stead\, Hertfordshire HP3 0LE
+UID:31272673@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Colney Heath v Arlesey Town
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
 DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188023
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272673
+END:VEVENT
+BEGIN:VEVENT
+UID:31274913@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Welwyn Garden City Development v Arlesey Town
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274913
+END:VEVENT
+BEGIN:VEVENT
+UID:31278749@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Arlesey Town v Hemel Hempstead Town
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Arlesey Recreation Ground\, Recreation Ground High Street\, Arles
+ ey SG15 6SN
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278749
+END:VEVENT
+BEGIN:VEVENT
+UID:31278759@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Arlesey Town v Harpenden Town
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Arlesey Recreation Ground\, Recreation Ground High Street\, Arles
+ ey SG15 6SN
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278759
 END:VEVENT
 END:VCALENDAR

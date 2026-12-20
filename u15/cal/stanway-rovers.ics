@@ -25,42 +25,41 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166308@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Chelmsford City v Stanway Rovers
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Melbourne Park\, Salerno Way\, Chelmsford\, Essex CM1 2EH
-DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166308
-END:VEVENT
-BEGIN:VEVENT
-UID:31166933@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Stanway Rovers v AFC Pegasus Colchester
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31277663@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Stanway Rovers v Springfield
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Stanway School\, Winstree Road\, Stanway\, Colchester\, Essex CO3
   0QA
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166933
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277663
 END:VEVENT
 BEGIN:VEVENT
-UID:31190981@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Takeley v Stanway Rovers
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
- rlow\, Essex CM17 9LX
+UID:31277667@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Haverhill Rovers EJA v Stanway Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190981
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277667
+END:VEVENT
+BEGIN:VEVENT
+UID:31166308@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Chelmsford City v Stanway Rovers
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Melbourne Park\, Salerno Way\, Chelmsford\, Essex CM1 2EH
+DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31166308
 END:VEVENT
 BEGIN:VEVENT
 UID:31238972@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:AFC Pegasus Colchester v Stanway Rovers (Peter Peters Shield)
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
@@ -72,7 +71,7 @@ URL:https://fulltime.thefa.com/displayFixture.html?id=31238972
 END:VEVENT
 BEGIN:VEVENT
 UID:31212920@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Bowers & Pitsea v Stanway Rovers (Essex Rosser U15 Cup)
 DTSTART;TZID=Europe/London:20261129T120000
 DTEND;TZID=Europe/London:20261129T134000

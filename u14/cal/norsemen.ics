@@ -25,30 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187527@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:West Essex v Norsemen
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Wadham Lodge Sports Ground (Match Day Centres)\, Wadham Lodge Spo
- rts Ground Brookscroft Road\, London E17 4JP
-DESCRIPTION:U14 Orange league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187527
-END:VEVENT
-BEGIN:VEVENT
-UID:31211444@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Norsemen v Wingate & Finchley
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T114000
-LOCATION:Edmonton Sports and Social Club\, Church Street\, London N9 9HL
-DESCRIPTION:U14 Orange league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211444
-END:VEVENT
-BEGIN:VEVENT
 UID:31103363@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Norsemen v Colney Heath (League Cup)
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T114000

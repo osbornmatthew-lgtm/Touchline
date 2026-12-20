@@ -25,45 +25,46 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165010@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hackney Wick U17 v Enfield Borough (Green)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165010
+UID:31229712@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hackney Wick U17 v Takeley
+DTSTART;TZID=Europe/London:20261220T103000
+DTEND;TZID=Europe/London:20261220T121000
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31229712
 END:VEVENT
 BEGIN:VEVENT
-UID:31167619@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+UID:31268666@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Takeley v Hackney Wick U17
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
+ rlow\, Essex CM17 9LX
+DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268666
+END:VEVENT
+BEGIN:VEVENT
+UID:31268668@touchline-eja-u18
+DTSTAMP:20261220T093856Z
 SUMMARY:Enfield Borough (Green) v Hackney Wick U17
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
  d EN3 5HA
 DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167619
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268668
 END:VEVENT
 BEGIN:VEVENT
-UID:31191475@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hackney Wick U17 v Potters Bar Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31268671@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hackney Wick U17 v Cheshunt
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191475
-END:VEVENT
-BEGIN:VEVENT
-UID:31229712@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hackney Wick U17 v Takeley
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31229712
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268671
 END:VEVENT
 END:VCALENDAR

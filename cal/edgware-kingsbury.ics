@@ -25,33 +25,63 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31271662@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Edgware & Kingsbury v Cheshunt
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271662
+END:VEVENT
+BEGIN:VEVENT
+UID:31271664@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Edgware & Kingsbury v May & Baker Eastbrook
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271664
+END:VEVENT
+BEGIN:VEVENT
+UID:31271668@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Cockfosters v Edgware & Kingsbury
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271668
+END:VEVENT
+BEGIN:VEVENT
+UID:31271672@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Edgware & Kingsbury v Broadfields United
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271672
+END:VEVENT
+BEGIN:VEVENT
 UID:31162120@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:London Lions v Edgware & Kingsbury
-DTSTART;TZID=Europe/London:20261122T100000
-DTEND;TZID=Europe/London:20261122T114000
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 LOCATION:Maccabi London Sports Ground\, Rowley Lane\, Barnet EN5 3HW
-DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31162120
 END:VEVENT
 BEGIN:VEVENT
 UID:31165695@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Edgware & Kingsbury v Wormley Rovers
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20270214T120000
+DTEND;TZID=Europe/London:20270214T134000
+DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31165695
-END:VEVENT
-BEGIN:VEVENT
-UID:31167139@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Edgware & Kingsbury v Cockfosters
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167139
 END:VEVENT
 END:VCALENDAR

@@ -25,49 +25,49 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:30985427@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Ware v Hertford Heath
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
- UQ
+UID:31190897@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Hertford Heath v Hertford Town
+DTSTART;TZID=Europe/London:20261220T120000
+DTEND;TZID=Europe/London:20261220T134000
+LOCATION:Trinity Playing Fields\, Fanhams Hall Road\, Hertfordshire\, Hert
+ fordshire SG12 7NN
 DESCRIPTION:U15 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30985427
+URL:https://fulltime.thefa.com/displayFixture.html?id=31190897
+END:VEVENT
+BEGIN:VEVENT
+UID:31281508@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Hertford Heath v Norsemen
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281508
 END:VEVENT
 BEGIN:VEVENT
 UID:31190914@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Cockfosters v Hertford Heath
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31190914
 END:VEVENT
 BEGIN:VEVENT
-UID:31190897@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Hertford Heath v Cheshunt
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31281523@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Edgware & Kingsbury v Hertford Heath
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190897
-END:VEVENT
-BEGIN:VEVENT
-UID:31190913@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Hertford Heath v Norsemen
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190913
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281523
 END:VEVENT
 BEGIN:VEVENT
 UID:31116248@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Hertford Heath v Ryan (League Cup)
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T114000

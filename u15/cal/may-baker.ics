@@ -25,37 +25,59 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31279903@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:May & Baker v Hackney Wick
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U15 Purple league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279903
+END:VEVENT
+BEGIN:VEVENT
 UID:31166892@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Hackney Wick v May & Baker
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U15 Purple league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31166892
 END:VEVENT
 BEGIN:VEVENT
+UID:31279907@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:West Essex v May & Baker
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Wadham Lodge Sports Ground (Match Day Centres)\, Wadham Lodge Spo
+ rts Ground Brookscroft Road\, London E17 4JP
+DESCRIPTION:U15 Purple league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279907
+END:VEVENT
+BEGIN:VEVENT
+UID:31279909@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Frenford v May & Baker
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U15 Purple league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279909
+END:VEVENT
+BEGIN:VEVENT
 UID:31190927@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:May & Baker v Ryan
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
 LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
  ham RM9 5PU
 DESCRIPTION:U15 Purple league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31190927
-END:VEVENT
-BEGIN:VEVENT
-UID:31211972@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:May & Baker v Frenford (Essex Rosser U15 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:May & Baker Sports and Social Club\, May and Baker Sports Ground 
- May and Baker Way\, Dagenham RM7 0QX
-DESCRIPTION:Essex Rosser U15 Cup. Kick-off time not published yet. Check F
- A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211972
 END:VEVENT
 END:VCALENDAR

@@ -25,35 +25,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187311@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Ware v St Margaretsbury
-DTSTART;TZID=Europe/London:20261206T140000
-DTEND;TZID=Europe/London:20261206T154000
-LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
- UQ
-DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187311
-END:VEVENT
-BEGIN:VEVENT
-UID:31211296@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Ware v Takeley
-DTSTART;TZID=Europe/London:20261213T140000
-DTEND;TZID=Europe/London:20261213T154000
-LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
- UQ
-DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211296
-END:VEVENT
-BEGIN:VEVENT
 UID:31230490@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Hertford Town v Ware
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T123000
+DTEND;TZID=Europe/London:20261220T141000
+LOCATION:Hertingfordbury Park\, West Street\, Hertford\, Hertfordshire SG1
+ 3 8EZ
+DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230490
+END:VEVENT
+BEGIN:VEVENT
+UID:31278432@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Ware v Colney Heath
+DTSTART;TZID=Europe/London:20270110T140000
+DTEND;TZID=Europe/London:20270110T154000
+LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
+ UQ
+DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278432
 END:VEVENT
 END:VCALENDAR

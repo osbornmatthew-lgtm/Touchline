@@ -25,19 +25,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31191476@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hemel Hempstead Town v Ware
-DTSTART;TZID=Europe/London:20261213T133000
-DTEND;TZID=Europe/London:20261213T151000
-LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
- ordshire HP2 4HW
+UID:30811632@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Potters Bar Town v Ware
+DTSTART;TZID=Europe/London:20270124T140000
+DTEND;TZID=Europe/London:20270124T154000
 DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191476
+URL:https://fulltime.thefa.com/displayFixture.html?id=30811632
+END:VEVENT
+BEGIN:VEVENT
+UID:31268673@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Ware v Enfield Town
+DTSTART;TZID=Europe/London:20270207T120000
+DTEND;TZID=Europe/London:20270207T134000
+LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
+ UQ
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268673
 END:VEVENT
 BEGIN:VEVENT
 UID:31204145@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Cheshunt Ambers v Ware (Magnus Cup)
 DTSTART;TZID=Europe/London:20261209T194500
 DTEND;TZID=Europe/London:20261209T212500
@@ -47,13 +56,13 @@ DESCRIPTION:Magnus Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31204145
 END:VEVENT
 BEGIN:VEVENT
-UID:30966015@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Ware v Ware U17 (Hertfordshire FA U18 Boys Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
+UID:31247607@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Potters Bar Town v Ware (Hertfordshire FA U18 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270131T103000
+DTEND;TZID=Europe/London:20270131T121000
 DESCRIPTION:Hertfordshire FA U18 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30966015
+URL:https://fulltime.thefa.com/displayFixture.html?id=31247607
 END:VEVENT
 END:VCALENDAR

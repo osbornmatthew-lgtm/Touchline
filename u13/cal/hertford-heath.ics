@@ -25,24 +25,107 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31188106@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Hertford Heath v Frenford
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188106
+UID:31231213@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Wingate & Finchley v Hertford Heath
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231213
 END:VEVENT
 BEGIN:VEVENT
-UID:31231213@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Wingate & Finchley v Hertford Heath
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+UID:31269231@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cheshunt v Hertford Heath
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Cheshunt FC (The Stadium)\, Theobalds Lane\, Cheshunt\, Waltham C
+ ross\, Hertfordshire EN8 8RU
 DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231213
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269231
+END:VEVENT
+BEGIN:VEVENT
+UID:31270074@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Redbridge
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270074
+END:VEVENT
+BEGIN:VEVENT
+UID:31278807@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Enfield Borough v Hertford Heath
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278807
+END:VEVENT
+BEGIN:VEVENT
+UID:31278808@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Enfield Borough
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278808
+END:VEVENT
+BEGIN:VEVENT
+UID:31278830@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Hornchurch
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278830
+END:VEVENT
+BEGIN:VEVENT
+UID:31278855@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ryan v Hertford Heath
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278855
+END:VEVENT
+BEGIN:VEVENT
+UID:31282116@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Cheshunt
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282116
+END:VEVENT
+BEGIN:VEVENT
+UID:31282145@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Cockfosters
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282145
+END:VEVENT
+BEGIN:VEVENT
+UID:31282158@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ilford v Hertford Heath
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282158
 END:VEVENT
 END:VCALENDAR

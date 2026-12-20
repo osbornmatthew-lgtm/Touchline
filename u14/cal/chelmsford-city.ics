@@ -25,43 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187593@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Chelmsford City v Brentwood Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187593
-END:VEVENT
-BEGIN:VEVENT
-UID:31211620@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Aveley v Chelmsford City
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211620
-END:VEVENT
-BEGIN:VEVENT
 UID:31230601@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Springfield v Chelmsford City
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+DESCRIPTION:U14 Red league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230601
 END:VEVENT
 BEGIN:VEVENT
-UID:31187546@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Chelmsford City v Benfleet (Essex Andrews U14 Cup)
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Moulsham High School\, Brian Close\, Chelmsford\, Essex CM2 9ES
-DESCRIPTION:Essex Andrews U14 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187546
+UID:31278471@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Chelmsford City v Witham Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278471
 END:VEVENT
 END:VCALENDAR

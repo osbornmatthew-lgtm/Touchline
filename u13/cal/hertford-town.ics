@@ -25,33 +25,109 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153413@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Ryan v Hertford Town
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153413
-END:VEVENT
-BEGIN:VEVENT
-UID:31212737@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Hertford Town v Ryan
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212737
-END:VEVENT
-BEGIN:VEVENT
 UID:31231142@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Cockfosters v Hertford Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+LOCATION:Old Elizabethans Memorial Playing Fields\, Mays Lane\, Barnet EN5
+  2AG
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231142
+END:VEVENT
+BEGIN:VEVENT
+UID:31269886@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Town v Cheshunt
+DTSTART;TZID=Europe/London:20270117T100000
+DTEND;TZID=Europe/London:20270117T114000
+LOCATION:Hertfordshire Sports Village\, De Havilland Campus Mosquito Way\,
+  Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269886
+END:VEVENT
+BEGIN:VEVENT
+UID:31272589@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Town v Cockfosters
+DTSTART;TZID=Europe/London:20270131T100000
+DTEND;TZID=Europe/London:20270131T114000
+LOCATION:Hertfordshire Sports Village\, De Havilland Campus Mosquito Way\,
+  Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272589
+END:VEVENT
+BEGIN:VEVENT
+UID:31274918@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Redbridge v Hertford Town
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231142
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274918
+END:VEVENT
+BEGIN:VEVENT
+UID:31278833@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Wingate & Finchley v Hertford Town
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278833
+END:VEVENT
+BEGIN:VEVENT
+UID:31278853@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ilford v Hertford Town
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278853
+END:VEVENT
+BEGIN:VEVENT
+UID:31282076@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Town v Wingate & Finchley
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282076
+END:VEVENT
+BEGIN:VEVENT
+UID:31282117@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hornchurch v Hertford Town
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282117
+END:VEVENT
+BEGIN:VEVENT
+UID:31282139@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Town v Ilford
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282139
+END:VEVENT
+BEGIN:VEVENT
+UID:31282144@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Hertford Town
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282144
 END:VEVENT
 END:VCALENDAR

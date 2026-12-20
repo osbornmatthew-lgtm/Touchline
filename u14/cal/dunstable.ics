@@ -25,32 +25,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31211117@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Dunstable v Kempston Rovers Colts
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Creasey Park Community Football Centre\, Creasey Park Drive\, Dun
- stable LU6 1BB
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211117
-END:VEVENT
-BEGIN:VEVENT
 UID:31230459@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Dunstable v Shefford Saints
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T111500
+DTEND;TZID=Europe/London:20261220T125500
 LOCATION:Creasey Park Community Football Centre\, Creasey Park Drive\, Dun
  stable LU6 1BB
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230459
 END:VEVENT
 BEGIN:VEVENT
+UID:31278169@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Yaxley v Dunstable
+DTSTART;TZID=Europe/London:20270110T100000
+DTEND;TZID=Europe/London:20270110T114000
+DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278169
+END:VEVENT
+BEGIN:VEVENT
 UID:31165121@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Netherton United v Dunstable (League Cup)
 DTSTART;TZID=Europe/London:20261206T120000
 DTEND;TZID=Europe/London:20261206T134000
@@ -58,13 +54,13 @@ DESCRIPTION:League Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31165121
 END:VEVENT
 BEGIN:VEVENT
-UID:31065824@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Dunstable v Kempston Rovers Colts (Under 14 Youth Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
+UID:31247486@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Leighton United v Dunstable (Under 14 Youth Challenge Cup)
+DTSTART;TZID=Europe/London:20270124T103000
+DTEND;TZID=Europe/London:20270124T121000
 DESCRIPTION:Under 14 Youth Challenge Cup. Check FA Full-Time for late chan
  ges.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31065824
+URL:https://fulltime.thefa.com/displayFixture.html?id=31247486
 END:VEVENT
 END:VCALENDAR

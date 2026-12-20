@@ -25,33 +25,13 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31154253@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Bovingdon v Dunmow Town
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Bovingdon Football Club\, Football Ground Green Lane\, Hemel Hemp
- stead\, Hertfordshire HP3 0LE
-DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31154253
-END:VEVENT
-BEGIN:VEVENT
-UID:31187309@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Dunmow Town v Potters Bar Town
-DTSTART;TZID=Europe/London:20261206T123000
-DTEND;TZID=Europe/London:20261206T141000
-DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187309
-END:VEVENT
-BEGIN:VEVENT
-UID:31211295@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Margaretsbury v Dunmow Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31278431@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Dunmow Town v Hertford Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U14 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211295
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278431
 END:VEVENT
 END:VCALENDAR

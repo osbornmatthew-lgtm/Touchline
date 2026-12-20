@@ -25,43 +25,76 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153396@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Real Bedford v Welwyn Garden City Development
-DTSTART;TZID=Europe/London:20261129T110000
-DTEND;TZID=Europe/London:20261129T124000
-LOCATION:Bedford Academy\, Mile Road\, Bedford MK42 9TR
-DESCRIPTION:U13 Brown league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153396
-END:VEVENT
-BEGIN:VEVENT
-UID:31212780@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Welwyn Garden City Development v Leighton Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212780
-END:VEVENT
-BEGIN:VEVENT
-UID:31188025@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Dunstable v Welwyn Garden City Development
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188025
-END:VEVENT
-BEGIN:VEVENT
 UID:31231019@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Welwyn Garden City Development v Hemel Hempstead Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261220T093714Z
+SUMMARY:Hemel Hempstead Town v Welwyn Garden City Development
+DTSTART;TZID=Europe/London:20261220T103000
+DTEND;TZID=Europe/London:20261220T121000
+LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
+ ordshire HP2 4HW
+DESCRIPTION:U13 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231019
+END:VEVENT
+BEGIN:VEVENT
+UID:31269858@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Welwyn Garden City Development v Real Bedford
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231019
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269858
+END:VEVENT
+BEGIN:VEVENT
+UID:31270067@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Welwyn Garden City Development v Hemel Hempstead Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270067
+END:VEVENT
+BEGIN:VEVENT
+UID:31272672@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Bovingdon v Welwyn Garden City Development
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Bovingdon Football Club\, Football Ground Green Lane\, Hemel Hemp
+ stead\, Hertfordshire HP3 0LE
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272672
+END:VEVENT
+BEGIN:VEVENT
+UID:31274913@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Welwyn Garden City Development v Arlesey Town
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274913
+END:VEVENT
+BEGIN:VEVENT
+UID:31278752@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Welwyn Garden City Development v Colney Heath
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278752
+END:VEVENT
+BEGIN:VEVENT
+UID:31278768@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Harpenden Town v Welwyn Garden City Development
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278768
 END:VEVENT
 END:VCALENDAR

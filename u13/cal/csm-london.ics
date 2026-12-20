@@ -25,44 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153441@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:CSM London v Tilbury
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
-  RM16 6DN
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153441
-END:VEVENT
-BEGIN:VEVENT
-UID:31212685@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Tilbury v CSM London
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
-  RM16 6DN
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212685
-END:VEVENT
-BEGIN:VEVENT
-UID:31188138@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Concord Rangers v CSM London
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Goals (Southend)\, 224 Chase High School Prittlewell Chase\, West
- cliff-On-Sea SS0 0RT
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188138
-END:VEVENT
-BEGIN:VEVENT
 UID:31231265@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Southend Manor v CSM London
 DTSTART;TZID=Europe/London:20261220T103000
 DTEND;TZID=Europe/London:20261220T121000
@@ -70,5 +34,75 @@ LOCATION:Southchurch Park Arena\, Southend Manor Football Club Northumberl
  and Crescent\, Southend-On-Sea SS1 2XB
 DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31231265
+END:VEVENT
+BEGIN:VEVENT
+UID:31269247@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hullbridge Sports v CSM London
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269247
+END:VEVENT
+BEGIN:VEVENT
+UID:31270085@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:CSM London v Grays Athletic
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270085
+END:VEVENT
+BEGIN:VEVENT
+UID:31274921@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:CSM London v May & Baker
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274921
+END:VEVENT
+BEGIN:VEVENT
+UID:31282199@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Leigh Ramblers v CSM London
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:The Len Forge Centre\, Eastwoodbury Lane\, Southend-On-Sea SS2 6U
+ H
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282199
+END:VEVENT
+BEGIN:VEVENT
+UID:31282208@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:CSM London v Rayleigh Town
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282208
+END:VEVENT
+BEGIN:VEVENT
+UID:31282382@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Aveley v CSM London
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
+ ndon RM15 4UA
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282382
 END:VEVENT
 END:VCALENDAR

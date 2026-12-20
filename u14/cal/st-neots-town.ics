@@ -25,55 +25,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31159314@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Neots Town v AFC Sudbury
-DTSTART;TZID=Europe/London:20261129T123000
-DTEND;TZID=Europe/London:20261129T141000
-LOCATION:St Neots Town Football Club\, Rowley Park Kester Way\, St. Neots\
- , Cambridgeshire PE19 6SL
-DESCRIPTION:U14 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31159314
-END:VEVENT
-BEGIN:VEVENT
-UID:31187153@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Neots Town v Mildenhall Town
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-LOCATION:St Neots Town Football Club\, Rowley Park Kester Way\, St. Neots\
- , Cambridgeshire PE19 6SL
-DESCRIPTION:U14 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187153
-END:VEVENT
-BEGIN:VEVENT
-UID:31211033@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Haverhill Rovers EJA v St Neots Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U14 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211033
-END:VEVENT
-BEGIN:VEVENT
 UID:31230438@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Newmarket Town v St Neots Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T123000
+DTEND;TZID=Europe/London:20261220T141000
+LOCATION:Newmarket Town Football Club\, The Tristel Global Stadium Cricket
+  Field Road\, Newmarket\, Cambridgeshire CB8 8BT
+DESCRIPTION:U14 Blue league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230438
 END:VEVENT
 BEGIN:VEVENT
-UID:31219820@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Neots Town v Yaxley (County Youth U14 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31297587@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Somersham Town v St Neots Town (County Youth U14 Cup)
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
 DESCRIPTION:County Youth U14 Cup. Kick-off time not published yet. Check F
  A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31219820
+URL:https://fulltime.thefa.com/displayFixture.html?id=31297587
 END:VEVENT
 END:VCALENDAR

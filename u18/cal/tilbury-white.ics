@@ -26,44 +26,34 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:31167634@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Concord Rangers v Tilbury White
-DTSTART;TZID=Europe/London:20261206T140000
-DTEND;TZID=Europe/London:20261206T154000
-DESCRIPTION:U18 Yellow league. Check FA Full-Time for late changes.
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31167634
 END:VEVENT
 BEGIN:VEVENT
-UID:31191490@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Tilbury White v Southend Manor
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31268543@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Tilbury White v Chelmsford City Whites
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:The Emr Stadium\, Chadfields\, Tilbury RM18 8NG
 DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191490
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268543
 END:VEVENT
 BEGIN:VEVENT
-UID:31229730@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Tilbury White v Witham Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31267644@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Tilbury White v Aveley Parkside
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
 LOCATION:The Emr Stadium\, Chadfields\, Tilbury RM18 8NG
 DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31229730
-END:VEVENT
-BEGIN:VEVENT
-UID:30625580@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley Parkside v Tilbury White (Essex Pelly U18 Cup)
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
- ndon RM15 4UA
-DESCRIPTION:Essex Pelly U18 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30625580
+URL:https://fulltime.thefa.com/displayFixture.html?id=31267644
 END:VEVENT
 END:VCALENDAR

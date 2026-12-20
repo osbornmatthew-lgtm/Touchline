@@ -25,11 +25,45 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31271631@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Colney Heath v Hertford Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Colney Heath Recreation Ground\, Sports Ground High Street\, Coln
+ ey Heath\, St Albans\, Hertfordshire AL4 0NP
+DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271631
+END:VEVENT
+BEGIN:VEVENT
+UID:31271634@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Eynesbury Rovers v Hertford Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271634
+END:VEVENT
+BEGIN:VEVENT
+UID:30503974@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Hertford Town v Leighton Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Hertingfordbury Park\, West Street\, Hertford\, Hertfordshire SG1
+ 3 8EZ
+DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30503974
+END:VEVENT
+BEGIN:VEVENT
 UID:31162586@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:St Margaretsbury v Hertford Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:St Margaretsbury FC\, St Margaretsbury Sports and Social Club Sta
  tion Road\, Stanstead Abbotts\, Hertfordshire SG12 8EH
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
@@ -37,8 +71,20 @@ DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
 URL:https://fulltime.thefa.com/displayFixture.html?id=31162586
 END:VEVENT
 BEGIN:VEVENT
+UID:31271637@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Hertford Town v Real Bedford
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Hertingfordbury Park\, West Street\, Hertford\, Hertfordshire SG1
+ 3 8EZ
+DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271637
+END:VEVENT
+BEGIN:VEVENT
 UID:31154473@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Hertford Town v Aylsham (League Cup)
 DTSTART;TZID=Europe/London:20261206T131500
 DTEND;TZID=Europe/London:20261206T145500
@@ -48,14 +94,13 @@ DESCRIPTION:League Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31154473
 END:VEVENT
 BEGIN:VEVENT
-UID:30934288@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:St Margaretsbury v Hertford Town (Hertfordshire FA U16 Boys Challe
- nge Cup)
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
+UID:31282238@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Hertford Town v Cheshunt (Hertfordshire FA U16 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270131T133000
+DTEND;TZID=Europe/London:20270131T151000
 DESCRIPTION:Hertfordshire FA U16 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30934288
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282238
 END:VEVENT
 END:VCALENDAR

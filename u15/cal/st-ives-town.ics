@@ -25,42 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166798@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:St Ives Town v Saffron Walden
-DTSTART;TZID=Europe/London:20261129T123000
-DTEND;TZID=Europe/London:20261129T141000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166798
-END:VEVENT
-BEGIN:VEVENT
-UID:31166841@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:St Ives Town v Yaxley
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166841
-END:VEVENT
-BEGIN:VEVENT
-UID:31190842@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Histon v St Ives Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Comberton Village College\, West Street\, Comberton\, Cambridge\,
-  Cambridgeshire CB23 7DU
+UID:31283723@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Cambridge City v St Ives Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190842
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283723
 END:VEVENT
 BEGIN:VEVENT
-UID:31220483@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Stanground Cardea Sports v St Ives Town (County Youth U15 Cup)
-DTSTART;TZID=Europe/London:20261206T140000
-DTEND;TZID=Europe/London:20261206T154000
-DESCRIPTION:County Youth U15 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31220483
+UID:31283733@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Godmanchester Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283733
+END:VEVENT
+BEGIN:VEVENT
+UID:31283762@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Histon
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283762
+END:VEVENT
+BEGIN:VEVENT
+UID:31297599@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Yaxley (County Youth U15 Cup)
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St Neots Town St Neots Town FC U12
+DESCRIPTION:County Youth U15 Cup. Kick-off time not published yet. Check F
+ A Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31297599
+END:VEVENT
+BEGIN:VEVENT
+UID:31297596@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Godmanchester Rovers (County Youth U15 Cup)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:County Youth U15 Cup. Kick-off time not published yet. Check F
+ A Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31297596
 END:VEVENT
 END:VCALENDAR

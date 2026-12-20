@@ -25,24 +25,72 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165045@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Arlesey Town v Royston Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Arlesey Town FC\, Hitchin Road\, Arlesey SG15 6RS
+UID:31268706@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Royston Town v Arlesey Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:King James Academy Royston (Upper School)\, Garden Walk\, Royston
+ \, Hertfordshire SG8 7JH
 DESCRIPTION:U18 Black league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165045
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268706
 END:VEVENT
 BEGIN:VEVENT
-UID:31191356@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:BSC U17 Town v Royston Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31268708@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Bedford Town v Royston Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U18 Black league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191356
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268708
+END:VEVENT
+BEGIN:VEVENT
+UID:30863720@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:St Neots Town v Royston Town
+DTSTART;TZID=Europe/London:20270131T100000
+DTEND;TZID=Europe/London:20270131T114000
+LOCATION:St Neots Town Football Club\, Rowley Park Kester Way\, St. Neots\
+ , Cambridgeshire PE19 6SL
+DESCRIPTION:U18 Black league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30863720
+END:VEVENT
+BEGIN:VEVENT
+UID:31268715@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Cambridge City v Royston Town
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Cambridge City Football Club\, Cambridge City Football Club West 
+ Way\, Sawston\, Cambridgeshire CB22 3FG
+DESCRIPTION:U18 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268715
+END:VEVENT
+BEGIN:VEVENT
+UID:31268717@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Royston Town v St Neots Town
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+LOCATION:King James Academy Royston (Upper School)\, Garden Walk\, Royston
+ \, Hertfordshire SG8 7JH
+DESCRIPTION:U18 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268717
+END:VEVENT
+BEGIN:VEVENT
+UID:31268718@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Royston Town v Cambridge City
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+LOCATION:King James Academy Royston (Upper School)\, Garden Walk\, Royston
+ \, Hertfordshire SG8 7JH
+DESCRIPTION:U18 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268718
 END:VEVENT
 END:VCALENDAR

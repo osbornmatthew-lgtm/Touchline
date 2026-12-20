@@ -25,45 +25,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187594@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Heybridge Swifts v AFC Pegasus Colchester
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187594
-END:VEVENT
-BEGIN:VEVENT
-UID:31211622@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Hullbridge Sports v AFC Pegasus Colchester
-DTSTART;TZID=Europe/London:20261213T140000
-DTEND;TZID=Europe/London:20261213T154000
-DESCRIPTION:U14 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211622
-END:VEVENT
-BEGIN:VEVENT
-UID:31230599@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Brentwood Town v AFC Pegasus Colchester
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Brentwood Town FC\, The Arena Doddinghurst Road\, Pilgrims Hatch\
- , Essex CM15 9NN
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230599
-END:VEVENT
-BEGIN:VEVENT
-UID:31075128@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:AFC Pegasus Colchester v Concord Rangers (Essex Andrews U14 Cup)
-DTSTART;TZID=Europe/London:20261129T121500
-DTEND;TZID=Europe/London:20261129T135500
+UID:31278469@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:AFC Pegasus Colchester v Heybridge Swifts
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
  ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
-DESCRIPTION:Essex Andrews U14 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31075128
+DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278469
 END:VEVENT
 END:VCALENDAR

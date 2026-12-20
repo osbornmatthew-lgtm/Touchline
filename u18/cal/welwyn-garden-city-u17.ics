@@ -25,32 +25,57 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165035@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Welwyn Garden City U17 v Harpenden Town
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165035
-END:VEVENT
-BEGIN:VEVENT
-UID:31191158@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Welwyn Garden City U17 v London Lions
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T114000
-DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191158
-END:VEVENT
-BEGIN:VEVENT
 UID:30811509@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:London Lions v Welwyn Garden City U17
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
 LOCATION:Maccabi London Sports Ground\, Rowley Lane\, Barnet EN5 3HW
+DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30811509
+END:VEVENT
+BEGIN:VEVENT
+UID:31268687@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Enfield Borough (Blue) v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
+ d EN3 5HA
 DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30811509
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268687
+END:VEVENT
+BEGIN:VEVENT
+UID:31268689@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Broadfields United Sundays v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268689
+END:VEVENT
+BEGIN:VEVENT
+UID:31268695@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Welwyn Garden City U17 v Hemel Hempstead Town U17
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268695
+END:VEVENT
+BEGIN:VEVENT
+UID:31268697@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hemel Hempstead Town U17 v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
+ ordshire HP2 4HW
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268697
 END:VEVENT
 END:VCALENDAR

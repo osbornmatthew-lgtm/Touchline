@@ -25,29 +25,11 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166795@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Netherton United v Yaxley
-DTSTART;TZID=Europe/London:20261129T120000
-DTEND;TZID=Europe/London:20261129T134000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166795
-END:VEVENT
-BEGIN:VEVENT
-UID:31166841@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:St Ives Town v Yaxley
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166841
-END:VEVENT
-BEGIN:VEVENT
 UID:31190844@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Yaxley v Saffron Walden
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Apg Park\, Yaxley Football Club Leading Drove\, Yaxley\, Cambridg
  eshire PE7 3NA
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
@@ -55,13 +37,37 @@ DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
 URL:https://fulltime.thefa.com/displayFixture.html?id=31190844
 END:VEVENT
 BEGIN:VEVENT
-UID:31220484@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Eynesbury Rovers v Yaxley (County Youth U15 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31283730@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Newmarket Town v Yaxley
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283730
+END:VEVENT
+BEGIN:VEVENT
+UID:31283760@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Godmanchester Rovers v Yaxley
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Godmanchester Rovers FC\, Godmanchester Rovers FC The Peter Hodso
+ n Community Ground\, Bearscroft Lane\, Godmanchester\, Cambridgeshire PE29
+  2LQ
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283760
+END:VEVENT
+BEGIN:VEVENT
+UID:31297599@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:St Ives Town v Yaxley (County Youth U15 Cup)
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:St Neots Town St Neots Town FC U12
 DESCRIPTION:County Youth U15 Cup. Kick-off time not published yet. Check F
  A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31220484
+URL:https://fulltime.thefa.com/displayFixture.html?id=31297599
 END:VEVENT
 END:VCALENDAR

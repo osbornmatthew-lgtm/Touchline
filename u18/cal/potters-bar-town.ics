@@ -25,37 +25,45 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167621@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Potters Bar Town v Takeley
-DTSTART;TZID=Europe/London:20261206T103000
-DTEND;TZID=Europe/London:20261206T121000
-DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167621
-END:VEVENT
-BEGIN:VEVENT
-UID:31191475@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hackney Wick U17 v Potters Bar Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191475
-END:VEVENT
-BEGIN:VEVENT
 UID:31229711@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Cockfosters v Potters Bar Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U18 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+LOCATION:Winchmore Hill Sports Club\, Firs Lane\, London N21 3ER
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31229711
 END:VEVENT
 BEGIN:VEVENT
+UID:31032010@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Potters Bar Town v Hemel Hempstead Town
+DTSTART;TZID=Europe/London:20270110T140000
+DTEND;TZID=Europe/London:20270110T154000
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31032010
+END:VEVENT
+BEGIN:VEVENT
+UID:31268665@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Enfield Town v Potters Bar Town
+DTSTART;TZID=Europe/London:20270117T123000
+DTEND;TZID=Europe/London:20270117T141000
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268665
+END:VEVENT
+BEGIN:VEVENT
+UID:30811632@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Potters Bar Town v Ware
+DTSTART;TZID=Europe/London:20270124T140000
+DTEND;TZID=Europe/London:20270124T154000
+DESCRIPTION:U18 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30811632
+END:VEVENT
+BEGIN:VEVENT
 UID:31143904@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Hemel Hempstead Town v Potters Bar Town (Magnus Cup)
 DTSTART;TZID=Europe/London:20261123T193000
 DTEND;TZID=Europe/London:20261123T211000
@@ -65,14 +73,13 @@ DESCRIPTION:Magnus Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31143904
 END:VEVENT
 BEGIN:VEVENT
-UID:30331939@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Potters Bar Town v Cheshunt (Hertfordshire FA U18 Boys Challenge C
- up)
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
+UID:31247607@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Potters Bar Town v Ware (Hertfordshire FA U18 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270131T103000
+DTEND;TZID=Europe/London:20270131T121000
 DESCRIPTION:Hertfordshire FA U18 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30331939
+URL:https://fulltime.thefa.com/displayFixture.html?id=31247607
 END:VEVENT
 END:VCALENDAR

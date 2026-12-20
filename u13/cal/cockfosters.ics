@@ -25,42 +25,115 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153411@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Frenford v Cockfosters
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153411
-END:VEVENT
-BEGIN:VEVENT
-UID:31212736@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Enfield Borough v Cockfosters
-DTSTART;TZID=Europe/London:20261206T102000
-DTEND;TZID=Europe/London:20261206T120000
-DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212736
-END:VEVENT
-BEGIN:VEVENT
-UID:31188105@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Cockfosters v Wingate & Finchley
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188105
-END:VEVENT
-BEGIN:VEVENT
 UID:31231142@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Cockfosters v Hertford Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+LOCATION:Old Elizabethans Memorial Playing Fields\, Mays Lane\, Barnet EN5
+  2AG
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231142
+END:VEVENT
+BEGIN:VEVENT
+UID:31269888@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ryan v Cockfosters
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231142
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269888
+END:VEVENT
+BEGIN:VEVENT
+UID:31270073@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Ryan
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270073
+END:VEVENT
+BEGIN:VEVENT
+UID:31272589@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Town v Cockfosters
+DTSTART;TZID=Europe/London:20270131T100000
+DTEND;TZID=Europe/London:20270131T114000
+LOCATION:Hertfordshire Sports Village\, De Havilland Campus Mosquito Way\,
+  Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272589
+END:VEVENT
+BEGIN:VEVENT
+UID:31274914@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Enfield Borough
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274914
+END:VEVENT
+BEGIN:VEVENT
+UID:31278806@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Frenford
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278806
+END:VEVENT
+BEGIN:VEVENT
+UID:31278829@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Cheshunt
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278829
+END:VEVENT
+BEGIN:VEVENT
+UID:31278854@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Redbridge v Cockfosters
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278854
+END:VEVENT
+BEGIN:VEVENT
+UID:31282074@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Ilford
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282074
+END:VEVENT
+BEGIN:VEVENT
+UID:31282138@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Hornchurch
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282138
+END:VEVENT
+BEGIN:VEVENT
+UID:31282145@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hertford Heath v Cockfosters
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282145
 END:VEVENT
 END:VCALENDAR

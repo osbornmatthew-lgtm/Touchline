@@ -25,48 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166803@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Leiston v Woodbridge Town
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
+UID:30985358@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Leiston v Aylsham
+DTSTART;TZID=Europe/London:20261220T120000
+DTEND;TZID=Europe/London:20261220T134000
 LOCATION:Leiston Town Athletic Association\, The Flannery Stadium Victory 
  Road\, Leiston\, Suffolk IP16 4DQ
 DESCRIPTION:U15 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166803
-END:VEVENT
-BEGIN:VEVENT
-UID:31166823@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Aylsham v Leiston
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166823
-END:VEVENT
-BEGIN:VEVENT
-UID:30985358@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Leiston v Aylsham
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Leiston Town Athletic Association\, The Flannery Stadium Victory 
- Road\, Leiston\, Suffolk IP16 4DQ
-DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=30985358
 END:VEVENT
 BEGIN:VEVENT
 UID:31190818@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Leiston v Dereham Town
+DTSTAMP:20261220T093826Z
+SUMMARY:Bury Town v Leiston
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
+DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31190818
+END:VEVENT
+BEGIN:VEVENT
+UID:31283822@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Leiston v Felixstowe & Walton United
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Leiston Town Athletic Association\, The Flannery Stadium Victory 
  Road\, Leiston\, Suffolk IP16 4DQ
 DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190818
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283822
+END:VEVENT
+BEGIN:VEVENT
+UID:31283837@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Dereham Town v Leiston
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283837
+END:VEVENT
+BEGIN:VEVENT
+UID:31283846@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Needham Market v Leiston
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U15 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283846
 END:VEVENT
 END:VCALENDAR

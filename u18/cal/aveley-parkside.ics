@@ -25,23 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167635@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley Parkside v Rayleigh Town Blue
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31229727@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Aveley Parkside v Chelmsford City Whites
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
 LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
  ndon RM15 4UA
-DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167635
+DESCRIPTION:U18 Yellow league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31229727
 END:VEVENT
 BEGIN:VEVENT
 UID:31191483@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Aveley Parkside v Billericay Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
  ndon RM15 4UA
 DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
@@ -49,26 +48,62 @@ DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
 URL:https://fulltime.thefa.com/displayFixture.html?id=31191483
 END:VEVENT
 BEGIN:VEVENT
-UID:31229727@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley Parkside v Chelmsford City Whites
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31268542@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Rayleigh Town Blue v Aveley Parkside
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
+ ssex SS6 9DT
+DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268542
+END:VEVENT
+BEGIN:VEVENT
+UID:31268555@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Aveley Parkside v Heybridge Swifts Yellow
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
  ndon RM15 4UA
 DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31229727
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268555
 END:VEVENT
 BEGIN:VEVENT
-UID:30625580@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley Parkside v Tilbury White (Essex Pelly U18 Cup)
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
+UID:31167635@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Aveley Parkside v Rayleigh Town Blue
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 LOCATION:Parkside (Aveley Football Club)\, Park Lane\, Aveley\, South Ocke
  ndon RM15 4UA
-DESCRIPTION:Essex Pelly U18 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30625580
+DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31167635
+END:VEVENT
+BEGIN:VEVENT
+UID:31267644@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Tilbury White v Aveley Parkside
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:The Emr Stadium\, Chadfields\, Tilbury RM18 8NG
+DESCRIPTION:U18 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31267644
+END:VEVENT
+BEGIN:VEVENT
+UID:31282196@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hornchurch White v Aveley Parkside (Essex Pelly U18 Cup)
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Old Parkonians FC\, Oakfield Playing Fields\, The Pavilion Forest
+  Road\, Ilford IG6 3HD
+DESCRIPTION:Essex Pelly U18 Cup. Kick-off time not published yet. Check FA
+  Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282196
 END:VEVENT
 END:VCALENDAR

@@ -24,46 +24,4 @@ DTSTART:19701025T020000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:31154362@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Edgware & Kingsbury v Wingate & Finchley
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U14 Orange league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31154362
-END:VEVENT
-BEGIN:VEVENT
-UID:31187528@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Wingate & Finchley v Enfield Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
-DESCRIPTION:U14 Orange league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187528
-END:VEVENT
-BEGIN:VEVENT
-UID:31211444@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Norsemen v Wingate & Finchley
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T114000
-LOCATION:Edmonton Sports and Social Club\, Church Street\, London N9 9HL
-DESCRIPTION:U14 Orange league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211444
-END:VEVENT
-BEGIN:VEVENT
-UID:31230540@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Wingate & Finchley v Edgware & Kingsbury
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
-DESCRIPTION:U14 Orange league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230540
-END:VEVENT
 END:VCALENDAR

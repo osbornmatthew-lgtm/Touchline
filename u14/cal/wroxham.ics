@@ -25,33 +25,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187034@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Wroxham v Needham Market
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Black league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187034
-END:VEVENT
-BEGIN:VEVENT
-UID:31210945@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Felixstowe & Walton United v Wroxham
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U14 Black league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31210945
-END:VEVENT
-BEGIN:VEVENT
 UID:31230390@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Wroxham v Fakenham Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+DESCRIPTION:U14 Black league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31230390
+END:VEVENT
+BEGIN:VEVENT
+UID:31278097@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Wroxham v Ipswich Wanderers
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U14 Black league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230390
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278097
 END:VEVENT
 END:VCALENDAR

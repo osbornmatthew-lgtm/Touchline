@@ -25,41 +25,40 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166796@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Newmarket Town v Eynesbury Rovers
-DTSTART;TZID=Europe/London:20261129T123000
-DTEND;TZID=Europe/London:20261129T141000
-LOCATION:Newmarket Town Football Club\, The Tristel Global Stadium Cricket
-  Field Road\, Newmarket\, Cambridgeshire CB8 8BT
-DESCRIPTION:U15 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166796
-END:VEVENT
-BEGIN:VEVENT
-UID:30985368@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Newmarket Town v Histon
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Newmarket Town Football Club\, The Tristel Global Stadium Cricket
-  Field Road\, Newmarket\, Cambridgeshire CB8 8BT
+UID:31283725@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Histon v Newmarket Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Comberton Village College\, West Street\, Comberton\, Cambridge\,
+  Cambridgeshire CB23 7DU
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30985368
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283725
 END:VEVENT
 BEGIN:VEVENT
-UID:30863775@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Newmarket Town v Godmanchester Rovers
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31283730@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Newmarket Town v Yaxley
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30863775
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283730
+END:VEVENT
+BEGIN:VEVENT
+UID:31283761@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Newmarket Town v Netherton United
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U15 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31283761
 END:VEVENT
 BEGIN:VEVENT
 UID:31051867@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Fakenham Town v Newmarket Town (Peter Peters Shield)
 DTSTART;TZID=Europe/London:20261209T194500
 DTEND;TZID=Europe/London:20261209T212500

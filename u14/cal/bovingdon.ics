@@ -25,29 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31154253@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Bovingdon v Dunmow Town
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
-LOCATION:Bovingdon Football Club\, Football Ground Green Lane\, Hemel Hemp
- stead\, Hertfordshire HP3 0LE
-DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31154253
-END:VEVENT
-BEGIN:VEVENT
 UID:31230491@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:St Margaretsbury v Bovingdon
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T120000
+DTEND;TZID=Europe/London:20261220T134000
+DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230491
 END:VEVENT
 BEGIN:VEVENT
 UID:31103362@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Hertford Town v Bovingdon (League Cup)
 DTSTART;TZID=Europe/London:20261206T153000
 DTEND;TZID=Europe/London:20261206T171000
@@ -57,14 +45,13 @@ DESCRIPTION:League Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31103362
 END:VEVENT
 BEGIN:VEVENT
-UID:30936779@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Albans City v Bovingdon (Hertfordshire FA U14 Boys Challenge Cu
- p)
-DTSTART;TZID=Europe/London:20261122T103000
-DTEND;TZID=Europe/London:20261122T121000
+UID:31286442@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Colney Heath v Bovingdon (Hertfordshire FA U14 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270124T103000
+DTEND;TZID=Europe/London:20270124T121000
 DESCRIPTION:Hertfordshire FA U14 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30936779
+URL:https://fulltime.thefa.com/displayFixture.html?id=31286442
 END:VEVENT
 END:VCALENDAR

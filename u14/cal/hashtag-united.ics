@@ -25,38 +25,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187657@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Hashtag United v Tilbury
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Yellow league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187657
-END:VEVENT
-BEGIN:VEVENT
-UID:31211672@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+UID:31278495@touchline-eja-u14
+DTSTAMP:20261220T093749Z
 SUMMARY:Hashtag United v Canvey Island
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U14 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211672
-END:VEVENT
-BEGIN:VEVENT
-UID:31230626@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Concord Rangers v Hashtag United
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Yellow league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230626
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278495
 END:VEVENT
 BEGIN:VEVENT
 UID:31103360@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Saffron Walden v Hashtag United (League Cup)
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
@@ -65,17 +45,5 @@ LOCATION:Saffron Walden County High Sports Centre\, Audley End Road\, Saff
 DESCRIPTION:League Cup. Kick-off time not published yet. Check FA Full-Tim
  e for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31103360
-END:VEVENT
-BEGIN:VEVENT
-UID:31186739@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Hashtag United v Takeley (Essex Andrews U14 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Forest Glade Sports Ground\, Barleylands Road\, Billericay CM11 2
- UD
-DESCRIPTION:Essex Andrews U14 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31186739
 END:VEVENT
 END:VCALENDAR

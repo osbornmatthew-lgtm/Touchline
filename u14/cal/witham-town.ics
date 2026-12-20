@@ -25,33 +25,13 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187595@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Witham Town v Hullbridge Sports
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31278471@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Chelmsford City v Witham Town
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187595
-END:VEVENT
-BEGIN:VEVENT
-UID:31230602@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Witham Town v Aveley
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230602
-END:VEVENT
-BEGIN:VEVENT
-UID:31185896@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Witham Town v Levels (Essex Andrews U14 Cup)
-DTSTART;TZID=Europe/London:20261129T120000
-DTEND;TZID=Europe/London:20261129T134000
-LOCATION:Lift New Rickstones\, Conrad Road\, Witham\, Essex CM8 2SD
-DESCRIPTION:Essex Andrews U14 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31185896
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278471
 END:VEVENT
 END:VCALENDAR

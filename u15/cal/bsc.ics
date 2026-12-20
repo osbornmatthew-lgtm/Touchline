@@ -25,40 +25,43 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:30985425@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:BSC v Cockfosters
-DTSTART;TZID=Europe/London:20261129T120000
-DTEND;TZID=Europe/London:20261129T134000
-LOCATION:Bishop's Stortford College\, Bishops Stortford College Maze Green
-  Road\, Bishops Stortford\, Hertfordshire CM23 2PJ
-DESCRIPTION:U15 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30985425
+UID:31281501@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:BSC v Edgware & Kingsbury
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281501
 END:VEVENT
 BEGIN:VEVENT
-UID:31166876@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Norsemen v BSC
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T114000
-DESCRIPTION:U15 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166876
+UID:31281505@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Cheshunt v BSC
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Cheshunt FC (The Stadium)\, Theobalds Lane\, Cheshunt\, Waltham C
+ ross\, Hertfordshire EN8 8RU
+DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281505
 END:VEVENT
 BEGIN:VEVENT
-UID:31190898@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Hertford Town v BSC
-DTSTART;TZID=Europe/London:20261213T123000
-DTEND;TZID=Europe/London:20261213T141000
-DESCRIPTION:U15 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190898
+UID:31281521@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:BSC v Norsemen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U15 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281521
 END:VEVENT
 BEGIN:VEVENT
 UID:31232160@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Ware v BSC (Hertfordshire FA U15 Boys Challenge Cup)
-DTSTART;TZID=Europe/London:20270124T103000
-DTEND;TZID=Europe/London:20270124T121000
+DTSTART;TZID=Europe/London:20270124T100000
+DTEND;TZID=Europe/London:20270124T114000
 DESCRIPTION:Hertfordshire FA U15 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31232160

@@ -25,47 +25,59 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165694@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Cockfosters v Broadfields United
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Old Elizabethans Memorial Playing Fields\, Mays Lane\, Barnet EN5
-  2AG
-DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165694
-END:VEVENT
-BEGIN:VEVENT
-UID:31167138@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Broadfields United v Ware
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31271660@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Broadfields United v London Lions
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:Tithe Farm Sports and Social Club\, 151 Rayners Lane\, Harrow HA2
   0XH
 DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167138
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271660
 END:VEVENT
 BEGIN:VEVENT
-UID:31191113@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Wormley Rovers v Broadfields United
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31271663@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Broadfields United v Cheshunt
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Tithe Farm Sports and Social Club\, 151 Rayners Lane\, Harrow HA2
+  0XH
 DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191113
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271663
 END:VEVENT
 BEGIN:VEVENT
-UID:31070325@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Broadfields United v Whetstone Wanderers (Middlesex FA Under-16 Cu
- p)
-DTSTART;TZID=Europe/London:20261108T120000
-DTEND;TZID=Europe/London:20261108T134000
+UID:31271667@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Broadfields United v Ware
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Tithe Farm Sports and Social Club\, 151 Rayners Lane\, Harrow HA2
+  0XH
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271667
+END:VEVENT
+BEGIN:VEVENT
+UID:31271672@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Edgware & Kingsbury v Broadfields United
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271672
+END:VEVENT
+BEGIN:VEVENT
+UID:31276440@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Broadfields United v Wealdstone (Middlesex FA Under-16 Cup)
+DTSTART;TZID=Europe/London:20270228T103000
+DTEND;TZID=Europe/London:20270228T121000
 DESCRIPTION:Middlesex FA Under-16 Cup. Check FA Full-Time for late changes
  .
-URL:https://fulltime.thefa.com/displayFixture.html?id=31070325
+URL:https://fulltime.thefa.com/displayFixture.html?id=31276440
 END:VEVENT
 END:VCALENDAR

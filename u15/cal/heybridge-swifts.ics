@@ -25,22 +25,11 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166306@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:AFC Pegasus Colchester v Heybridge Swifts
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
- ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
-DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166306
-END:VEVENT
-BEGIN:VEVENT
 UID:31166932@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Heybridge Swifts v Chelmsford City
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
  n\, Essex CM9 8FJ
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
@@ -48,20 +37,41 @@ DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
 URL:https://fulltime.thefa.com/displayFixture.html?id=31166932
 END:VEVENT
 BEGIN:VEVENT
-UID:31190980@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Springfield v Heybridge Swifts
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Chelmer Valley High School\, Court Road\, Broomfield\, Chelmsford
- \, Essex CM1 7ER
+UID:31277666@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Harlow Town v Heybridge Swifts
+DTSTART;TZID=Europe/London:20270124T100000
+DTEND;TZID=Europe/London:20270124T114000
+DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277666
+END:VEVENT
+BEGIN:VEVENT
+UID:31279900@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Heybridge Swifts v AFC Sudbury
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
+ n\, Essex CM9 8FJ
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190980
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279900
+END:VEVENT
+BEGIN:VEVENT
+UID:31264862@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Heybridge Swifts v Nation (Essex Rosser U15 Cup)
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
+ n\, Essex CM9 8FJ
+DESCRIPTION:Essex Rosser U15 Cup. Kick-off time not published yet. Check F
+ A Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31264862
 END:VEVENT
 BEGIN:VEVENT
 UID:31210783@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Aveley v Heybridge Swifts (Essex Rosser U15 Cup)
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207

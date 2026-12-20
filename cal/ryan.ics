@@ -25,21 +25,11 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165625@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Ryan v Ilford
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U16 Purple league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165625
-END:VEVENT
-BEGIN:VEVENT
 UID:31167156@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Buckhurst Hill v Ryan
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Buckhurst Hill Football Club\, Buckhurst Hill Football Club Rodin
  g Lane\, Buckhurst Hill\, Essex IG9 6BJ
 DESCRIPTION:U16 Purple league. Kick-off time not published yet. Check FA F
@@ -47,28 +37,41 @@ DESCRIPTION:U16 Purple league. Kick-off time not published yet. Check FA F
 URL:https://fulltime.thefa.com/displayFixture.html?id=31167156
 END:VEVENT
 BEGIN:VEVENT
-UID:31191123@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Ryan v Woodford Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31271652@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Walthamstow v Ryan
+DTSTART;TZID=Europe/London:20270124T100000
+DTEND;TZID=Europe/London:20270124T114000
+LOCATION:Wadham Lodge Sports Ground (Match Day Centres)\, Wadham Lodge Spo
+ rts Ground Brookscroft Road\, London E17 4JP
+DESCRIPTION:U16 Purple league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271652
+END:VEVENT
+BEGIN:VEVENT
+UID:31165625@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Ilford v Ryan
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Cricklefields Athletics Ground\, Cricklefield Stadium\, The Pavil
+ ion Cricklefield Place\, Ilford IG1 1FY
 DESCRIPTION:U16 Purple league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191123
+URL:https://fulltime.thefa.com/displayFixture.html?id=31165625
 END:VEVENT
 BEGIN:VEVENT
 UID:31165619@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Redbridge v Ryan
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 DESCRIPTION:U16 Purple league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31165619
 END:VEVENT
 BEGIN:VEVENT
 UID:31231301@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Ryan v Leighton Town (Chairman's Cup)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -77,16 +80,5 @@ LOCATION:Wadham Lodge Sports Ground (Match Day Centres)\, Wadham Lodge Spo
 DESCRIPTION:Chairman's Cup. Kick-off time not published yet. Check FA Full
  -Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31231301
-END:VEVENT
-BEGIN:VEVENT
-UID:31188373@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Dagenham United v Ryan (Essex Cassels U16 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Dagenham United FC\, Manor Road\, Dagenham RM10 8BE
-DESCRIPTION:Essex Cassels U16 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188373
 END:VEVENT
 END:VCALENDAR

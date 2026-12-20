@@ -25,33 +25,33 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167602@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Redbridge Brown v Ryan Red
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31268674@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Redbridge Brown v Hornchurch Brown
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167602
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268674
+END:VEVENT
+BEGIN:VEVENT
+UID:31268677@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Redbridge Brown v Norsemen
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268677
 END:VEVENT
 BEGIN:VEVENT
 UID:31191470@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Redbridge Brown v Ilford
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31191470
-END:VEVENT
-BEGIN:VEVENT
-UID:31177334@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Redbridge Brown v Berry Boys U17 Green (Essex Pelly U18 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:Essex Pelly U18 Cup. Kick-off time not published yet. Check FA
-  Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31177334
 END:VEVENT
 END:VCALENDAR

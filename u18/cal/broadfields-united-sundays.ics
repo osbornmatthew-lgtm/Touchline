@@ -25,39 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165033@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Broadfields United Sundays v Wingate & Finchley
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
-DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165033
-END:VEVENT
-BEGIN:VEVENT
-UID:31167587@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Broadfields United Sundays v Enfield Borough (Blue)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
- d EN3 5HA
-DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167587
-END:VEVENT
-BEGIN:VEVENT
-UID:31093627@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Broadfields United Sundays v Cheshunt Ambers
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31093627
-END:VEVENT
-BEGIN:VEVENT
 UID:31229707@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Hemel Hempstead Town U17 v Broadfields United Sundays
 DTSTART;TZID=Europe/London:20261220T133000
 DTEND;TZID=Europe/London:20261220T151000
@@ -65,5 +34,56 @@ LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
  ordshire HP2 4HW
 DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31229707
+END:VEVENT
+BEGIN:VEVENT
+UID:31268689@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Broadfields United Sundays v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268689
+END:VEVENT
+BEGIN:VEVENT
+UID:31165034@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:London Lions v Broadfields United Sundays
+DTSTART;TZID=Europe/London:20270124T103000
+DTEND;TZID=Europe/London:20270124T121000
+LOCATION:Maccabi London Sports Ground\, Rowley Lane\, Barnet EN5 3HW
+DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31165034
+END:VEVENT
+BEGIN:VEVENT
+UID:31268696@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Broadfields United Sundays v Enfield Borough (Blue)
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268696
+END:VEVENT
+BEGIN:VEVENT
+UID:30983759@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Broadfields United Sundays v Hemel Hempstead Town U17
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30983759
+END:VEVENT
+BEGIN:VEVENT
+UID:30811510@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Ware U17 v Broadfields United Sundays
+DTSTART;TZID=Europe/London:20270214T140000
+DTEND;TZID=Europe/London:20270214T154000
+LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
+ UQ
+DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30811510
 END:VEVENT
 END:VCALENDAR

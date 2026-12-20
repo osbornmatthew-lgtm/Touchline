@@ -26,10 +26,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:31165480@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Hashtag United v Concord Rangers
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:Forest Glade Sports Ground\, Barleylands Road\, Billericay CM11 2
  UD
 DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
@@ -37,27 +37,25 @@ DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
 URL:https://fulltime.thefa.com/displayFixture.html?id=31165480
 END:VEVENT
 BEGIN:VEVENT
+UID:31270138@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Aveley v Hashtag United
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270138
+END:VEVENT
+BEGIN:VEVENT
 UID:31191151@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Billericay Town v Hashtag United
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Billericay Town FC (New Lodge)\, Blunts Wall Road\, Billericay\, 
  Essex CM12 9SA
 DESCRIPTION:U16 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31191151
-END:VEVENT
-BEGIN:VEVENT
-UID:31185905@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Hashtag United v Writtle Minors (Essex Cassels U16 Cup)
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Forest Glade Sports Ground\, Barleylands Road\, Billericay CM11 2
- UD
-DESCRIPTION:Essex Cassels U16 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31185905
 END:VEVENT
 END:VCALENDAR

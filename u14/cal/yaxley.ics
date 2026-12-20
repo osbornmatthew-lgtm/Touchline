@@ -25,37 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31154053@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Yaxley v Shefford Saints
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31154053
-END:VEVENT
-BEGIN:VEVENT
-UID:31187253@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Leighton Town v Yaxley
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187253
-END:VEVENT
-BEGIN:VEVENT
-UID:31211118@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Godmanchester Rovers v Yaxley
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211118
-END:VEVENT
-BEGIN:VEVENT
 UID:31230463@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Yaxley v St Ives Town
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T114000
@@ -63,13 +34,12 @@ DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230463
 END:VEVENT
 BEGIN:VEVENT
-UID:31219820@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:St Neots Town v Yaxley (County Youth U14 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:County Youth U14 Cup. Kick-off time not published yet. Check F
- A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31219820
+UID:31278169@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Yaxley v Dunstable
+DTSTART;TZID=Europe/London:20270110T100000
+DTEND;TZID=Europe/London:20270110T114000
+DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278169
 END:VEVENT
 END:VCALENDAR

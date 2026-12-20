@@ -25,23 +25,46 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166852@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Leighton Town v Baldock Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31281528@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Leighton Town v Colney Heath
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U15 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166852
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281528
 END:VEVENT
 BEGIN:VEVENT
-UID:31013853@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Sundon Park Rangers v Leighton Town (Under 15 Youth Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
+UID:31281533@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Arlesey Town v Leighton Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Arlesey Recreation Ground\, Recreation Ground High Street\, Arles
+ ey SG15 6SN
+DESCRIPTION:U15 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281533
+END:VEVENT
+BEGIN:VEVENT
+UID:31281536@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Colney Heath v Leighton Town
+DTSTART;TZID=Europe/London:20270131T115000
+DTEND;TZID=Europe/London:20270131T133000
+LOCATION:Samuel Ryder Academy\, Drakes Drive\, St. Albans\, Hertfordshire 
+ AL1 5AR
+DESCRIPTION:U15 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281536
+END:VEVENT
+BEGIN:VEVENT
+UID:31251163@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Dunstable v Leighton Town (Under 15 Youth Challenge Cup)
+DTSTART;TZID=Europe/London:20270117T140000
+DTEND;TZID=Europe/London:20270117T154000
 DESCRIPTION:Under 15 Youth Challenge Cup. Check FA Full-Time for late chan
  ges.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31013853
+URL:https://fulltime.thefa.com/displayFixture.html?id=31251163
 END:VEVENT
 END:VCALENDAR

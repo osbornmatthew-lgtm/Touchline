@@ -25,31 +25,42 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167138@touchline-eja
-DTSTAMP:20261202T203012Z
+UID:31271666@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Ware v Wingate & Finchley
+DTSTART;TZID=Europe/London:20270117T120000
+DTEND;TZID=Europe/London:20270117T134000
+LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
+ UQ
+DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271666
+END:VEVENT
+BEGIN:VEVENT
+UID:31271667@touchline-eja
+DTSTAMP:20261220T093644Z
 SUMMARY:Broadfields United v Ware
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:Tithe Farm Sports and Social Club\, 151 Rayners Lane\, Harrow HA2
   0XH
 DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167138
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271667
 END:VEVENT
 BEGIN:VEVENT
-UID:31191111@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Ware v London Lions
-DTSTART;TZID=Europe/London:20261213T120000
-DTEND;TZID=Europe/London:20261213T134000
+UID:30896863@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Ware v Cheshunt
+DTSTART;TZID=Europe/London:20270207T140000
+DTEND;TZID=Europe/London:20270207T154000
 LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
  UQ
 DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191111
+URL:https://fulltime.thefa.com/displayFixture.html?id=30896863
 END:VEVENT
 BEGIN:VEVENT
 UID:31230686@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Bury Town v Ware (Chairman's Cup)
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -60,13 +71,13 @@ DESCRIPTION:Chairman's Cup. Kick-off time not published yet. Check FA Full
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230686
 END:VEVENT
 BEGIN:VEVENT
-UID:30182827@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Baldock Town v Ware (Hertfordshire FA U16 Boys Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
+UID:31247608@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Potters Bar Town v Ware (Hertfordshire FA U16 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270124T103000
+DTEND;TZID=Europe/London:20270124T121000
 DESCRIPTION:Hertfordshire FA U16 Boys Challenge Cup. Check FA Full-Time fo
  r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30182827
+URL:https://fulltime.thefa.com/displayFixture.html?id=31247608
 END:VEVENT
 END:VCALENDAR

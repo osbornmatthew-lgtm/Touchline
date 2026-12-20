@@ -25,37 +25,45 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31211293@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Colney Heath v BSC
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Colney Heath Recreation Ground\, Sports Ground High Street\, Coln
- ey Heath\, St Albans\, Hertfordshire AL4 0NP
-DESCRIPTION:U14 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211293
-END:VEVENT
-BEGIN:VEVENT
 UID:31230489@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:BSC v Colney Heath
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Bishop's Stortford College\, Bishops Stortford College Maze Green
-  Road\, Bishops Stortford\, Hertfordshire CM23 2PJ
-DESCRIPTION:U14 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T120000
+DTEND;TZID=Europe/London:20261220T134000
+LOCATION:Rda Stadium\, Woodside Park Dunmow Road\, Birchanger\, Bishop's S
+ tortford\, Hertfordshire CM23 5RG
+DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230489
 END:VEVENT
 BEGIN:VEVENT
+UID:31278432@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Ware v Colney Heath
+DTSTART;TZID=Europe/London:20270110T140000
+DTEND;TZID=Europe/London:20270110T154000
+LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
+ UQ
+DESCRIPTION:U14 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278432
+END:VEVENT
+BEGIN:VEVENT
 UID:31103363@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Norsemen v Colney Heath (League Cup)
 DTSTART;TZID=Europe/London:20261129T100000
 DTEND;TZID=Europe/London:20261129T114000
 LOCATION:Edmonton Sports and Social Club\, Church Street\, London N9 9HL
 DESCRIPTION:League Cup. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31103363
+END:VEVENT
+BEGIN:VEVENT
+UID:31286442@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Colney Heath v Bovingdon (Hertfordshire FA U14 Boys Challenge Cup)
+DTSTART;TZID=Europe/London:20270124T103000
+DTEND;TZID=Europe/London:20270124T121000
+DESCRIPTION:Hertfordshire FA U14 Boys Challenge Cup. Check FA Full-Time fo
+ r late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31286442
 END:VEVENT
 END:VCALENDAR

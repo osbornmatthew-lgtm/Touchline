@@ -25,23 +25,44 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166851@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Dunstable v Colney Heath
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31281535@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Dunstable v Harpenden Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U15 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166851
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281535
 END:VEVENT
 BEGIN:VEVENT
-UID:31066928@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Ampthill Town v Dunstable (Under 15 Youth Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T140000
-DTEND;TZID=Europe/London:20261129T154000
+UID:31281538@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Real Bedford v Dunstable
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Bedford Academy\, Mile Road\, Bedford MK42 9TR
+DESCRIPTION:U15 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31281538
+END:VEVENT
+BEGIN:VEVENT
+UID:31247831@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Dunstable v Meltis Rangers (Under 15 Youth Challenge Cup)
+DTSTART;TZID=Europe/London:20270117T140000
+DTEND;TZID=Europe/London:20270117T154000
 DESCRIPTION:Under 15 Youth Challenge Cup. Check FA Full-Time for late chan
  ges.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31066928
+URL:https://fulltime.thefa.com/displayFixture.html?id=31247831
+END:VEVENT
+BEGIN:VEVENT
+UID:31251163@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Dunstable v Leighton Town (Under 15 Youth Challenge Cup)
+DTSTART;TZID=Europe/London:20270117T140000
+DTEND;TZID=Europe/London:20270117T154000
+DESCRIPTION:Under 15 Youth Challenge Cup. Check FA Full-Time for late chan
+ ges.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31251163
 END:VEVENT
 END:VCALENDAR

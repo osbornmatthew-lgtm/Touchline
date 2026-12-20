@@ -25,27 +25,37 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167232@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:LGCE v Leighton Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Letchworth Eagles FC (Pixmore Pitches)\, Baldock Road\, Letchwort
- h Garden City\, Hertfordshire SG6 2EN
+UID:31271633@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Colney Heath v LGCE
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Colney Heath Recreation Ground\, Sports Ground High Street\, Coln
+ ey Heath\, St Albans\, Hertfordshire AL4 0NP
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167232
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271633
 END:VEVENT
 BEGIN:VEVENT
-UID:30514941@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:LGCE v Baldock Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31271638@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:LGCE v Bedford Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 LOCATION:Letchworth Eagles FC (Pixmore Pitches)\, Baldock Road\, Letchwort
  h Garden City\, Hertfordshire SG6 2EN
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30514941
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271638
+END:VEVENT
+BEGIN:VEVENT
+UID:31271640@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Bedford Town v LGCE
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271640
 END:VEVENT
 END:VCALENDAR

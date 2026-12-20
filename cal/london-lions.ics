@@ -25,45 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31162120@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:London Lions v Edgware & Kingsbury
-DTSTART;TZID=Europe/London:20261122T100000
-DTEND;TZID=Europe/London:20261122T114000
-LOCATION:Maccabi London Sports Ground\, Rowley Lane\, Barnet EN5 3HW
-DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31162120
-END:VEVENT
-BEGIN:VEVENT
-UID:31167141@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Norsemen v London Lions
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Edmonton Sports and Social Club\, Church Street\, London N9 9HL
+UID:31271660@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Broadfields United v London Lions
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Tithe Farm Sports and Social Club\, 151 Rayners Lane\, Harrow HA2
+  0XH
 DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167141
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271660
 END:VEVENT
 BEGIN:VEVENT
-UID:31191111@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Ware v London Lions
-DTSTART;TZID=Europe/London:20261213T120000
-DTEND;TZID=Europe/London:20261213T134000
-LOCATION:Ware Football Club\, Wadesmill Road\, Ware\, Hertfordshire SG12 0
- UQ
-DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191111
+UID:31271665@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:London Lions v Cockfosters
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271665
 END:VEVENT
 BEGIN:VEVENT
-UID:31144846@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:London Lions v Leighton Town (RT Litho Cup)
-DTSTART;TZID=Europe/London:20261208T194500
-DTEND;TZID=Europe/London:20261208T212500
+UID:31271669@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:London Lions v Wormley Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271669
+END:VEVENT
+BEGIN:VEVENT
+UID:31271673@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:London Lions v Norsemen
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271673
+END:VEVENT
+BEGIN:VEVENT
+UID:31162120@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:London Lions v Edgware & Kingsbury
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 LOCATION:Maccabi London Sports Ground\, Rowley Lane\, Barnet EN5 3HW
-DESCRIPTION:RT Litho Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31144846
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31162120
 END:VEVENT
 END:VCALENDAR

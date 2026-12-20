@@ -25,38 +25,48 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167230@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Baldock Town v Eynesbury Rovers
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31271630@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Bedford Town v Eynesbury Rovers
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167230
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271630
 END:VEVENT
 BEGIN:VEVENT
-UID:31191089@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Eynesbury Rovers v Bedford Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31271634@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Eynesbury Rovers v Hertford Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191089
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271634
+END:VEVENT
+BEGIN:VEVENT
+UID:31271639@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Real Bedford v Eynesbury Rovers
+DTSTART;TZID=Europe/London:20270124T110000
+DTEND;TZID=Europe/London:20270124T124000
+LOCATION:Bedford Academy\, Mile Road\, Bedford MK42 9TR
+DESCRIPTION:U16 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271639
 END:VEVENT
 BEGIN:VEVENT
 UID:30863828@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Leighton Town v Eynesbury Rovers
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U16 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=30863828
 END:VEVENT
 BEGIN:VEVENT
 UID:31220487@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Godmanchester Rovers v Eynesbury Rovers (County Youth U16 Cup)
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
@@ -66,15 +76,5 @@ LOCATION:Godmanchester Rovers FC\, Godmanchester Rovers FC The Peter Hodso
 DESCRIPTION:County Youth U16 Cup. Kick-off time not published yet. Check F
  A Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31220487
-END:VEVENT
-BEGIN:VEVENT
-UID:31220489@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:St Ives Town v Eynesbury Rovers (County Youth U16 Cup)
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-DESCRIPTION:County Youth U16 Cup. Kick-off time not published yet. Check F
- A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31220489
 END:VEVENT
 END:VCALENDAR

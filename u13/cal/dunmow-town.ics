@@ -25,45 +25,54 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153498@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Billericay Town v Dunmow Town
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Billericay Town FC (New Lodge)\, Blunts Wall Road\, Billericay\, 
- Essex CM12 9SA
-DESCRIPTION:U13 Yellow league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153498
-END:VEVENT
-BEGIN:VEVENT
-UID:31188151@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Dunmow Town v Billericay Town
-DTSTART;TZID=Europe/London:20261213T103000
-DTEND;TZID=Europe/London:20261213T121000
-DESCRIPTION:U13 Yellow league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188151
-END:VEVENT
-BEGIN:VEVENT
 UID:31230785@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Heybridge Swifts v Dunmow Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
- ull-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T140000
+DTEND;TZID=Europe/London:20261220T154000
+DESCRIPTION:U13 Yellow league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230785
 END:VEVENT
 BEGIN:VEVENT
-UID:31211128@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Rayleigh Town v Dunmow Town (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
- ssex SS6 9DT
-DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211128
+UID:31270003@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:AFC Pegasus Colchester v Dunmow Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
+ ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270003
+END:VEVENT
+BEGIN:VEVENT
+UID:31270099@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Dunmow Town v Bowers & Pitsea
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270099
+END:VEVENT
+BEGIN:VEVENT
+UID:31271832@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Sudbury Sports v Dunmow Town
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271832
+END:VEVENT
+BEGIN:VEVENT
+UID:31282405@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Dunmow Town v Chelmsford City
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282405
 END:VEVENT
 END:VCALENDAR

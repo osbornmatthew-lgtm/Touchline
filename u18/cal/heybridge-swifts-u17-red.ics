@@ -25,33 +25,68 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167626@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Aveley Millers v Heybridge Swifts U17 Red
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31268565@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Rayleigh Town Yellow v Heybridge Swifts U17 Red
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
+ ssex SS6 9DT
 DESCRIPTION:U18 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167626
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268565
+END:VEVENT
+BEGIN:VEVENT
+UID:31268570@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Redbridge Red v Heybridge Swifts U17 Red
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U18 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268570
+END:VEVENT
+BEGIN:VEVENT
+UID:31093283@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Heybridge Swifts U17 Red v Aveley Millers
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
+ n\, Essex CM9 8FJ
+DESCRIPTION:U18 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31093283
 END:VEVENT
 BEGIN:VEVENT
 UID:31032061@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Harlow Town Hawks v Heybridge Swifts U17 Red
-DTSTART;TZID=Europe/London:20261213T123000
-DTEND;TZID=Europe/London:20261213T141000
+DTSTART;TZID=Europe/London:20270131T123000
+DTEND;TZID=Europe/London:20270131T141000
 DESCRIPTION:U18 Red league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31032061
 END:VEVENT
 BEGIN:VEVENT
-UID:30625584@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Heybridge Swifts U17 Red v Southend Manor (Essex Pelly U18 Cup)
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
+UID:31268585@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hornchurch White v Heybridge Swifts U17 Red
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U18 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268585
+END:VEVENT
+BEGIN:VEVENT
+UID:31268575@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Heybridge Swifts U17 Red v Redbridge Red
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
 LOCATION:Heybridge Swifts Football Club\, Scraley Road\, Heybridge\, Maldo
  n\, Essex CM9 8FJ
-DESCRIPTION:Essex Pelly U18 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30625584
+DESCRIPTION:U18 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268575
 END:VEVENT
 END:VCALENDAR

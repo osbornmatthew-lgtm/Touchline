@@ -25,38 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31166307@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:AFC Sudbury v Springfield
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:The Elite Travel Stadium\, Brundon Lane\, Sudbury\, Suffolk CO10 
- 7HN
-DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31166307
+UID:31277663@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Stanway Rovers v Springfield
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Stanway School\, Winstree Road\, Stanway\, Colchester\, Essex CO3
+  0QA
+DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277663
 END:VEVENT
 BEGIN:VEVENT
-UID:31190980@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Springfield v Heybridge Swifts
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31279901@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Springfield v Haverhill Rovers EJA
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Chelmer Valley High School\, Court Road\, Broomfield\, Chelmsford
  \, Essex CM1 7ER
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31190980
-END:VEVENT
-BEGIN:VEVENT
-UID:31210744@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Springfield v Ilford (Essex Rosser U15 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Springfield Hall Park\, Springfield Hall Park\, Car Park Arun Clo
- se\, Chelmsford\, Essex CM1 7QE
-DESCRIPTION:Essex Rosser U15 Cup. Kick-off time not published yet. Check F
- A Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31210744
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279901
 END:VEVENT
 END:VCALENDAR

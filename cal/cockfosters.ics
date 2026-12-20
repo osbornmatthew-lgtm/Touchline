@@ -25,45 +25,52 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165694@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Cockfosters v Broadfields United
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Old Elizabethans Memorial Playing Fields\, Mays Lane\, Barnet EN5
-  2AG
-DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165694
-END:VEVENT
-BEGIN:VEVENT
-UID:31167139@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Edgware & Kingsbury v Cockfosters
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167139
-END:VEVENT
-BEGIN:VEVENT
-UID:31191112@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Wingate & Finchley v Cockfosters
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
-DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191112
-END:VEVENT
-BEGIN:VEVENT
 UID:31030363@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Wormley Rovers v Cockfosters
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+DESCRIPTION:U16 Green league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31030363
+END:VEVENT
+BEGIN:VEVENT
+UID:31271661@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Cockfosters v Norsemen
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31030363
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271661
+END:VEVENT
+BEGIN:VEVENT
+UID:31271665@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:London Lions v Cockfosters
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271665
+END:VEVENT
+BEGIN:VEVENT
+UID:31271668@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Cockfosters v Edgware & Kingsbury
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271668
+END:VEVENT
+BEGIN:VEVENT
+UID:31271671@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Cockfosters v Cheshunt
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271671
 END:VEVENT
 END:VCALENDAR

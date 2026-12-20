@@ -25,46 +25,86 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153349@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+UID:31269800@touchline-eja-u13
+DTSTAMP:20261220T093714Z
 SUMMARY:Ipswich Wanderers v Leiston
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 LOCATION:Gbs Stadium\, Gbs Stadium Humber Doucy Lane\, Ipswich\, Suffolk I
  P4 3NR
-DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153349
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269800
 END:VEVENT
 BEGIN:VEVENT
-UID:31212797@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Ipswich Wanderers v Wroxham
-DTSTART;TZID=Europe/London:20261206T120000
-DTEND;TZID=Europe/London:20261206T134000
+UID:31270040@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Stowmarket Town v Ipswich Wanderers
+DTSTART;TZID=Europe/London:20270124T123000
+DTEND;TZID=Europe/London:20270124T141000
+LOCATION:Stowmarket High School\, Onehouse Road\, Stowmarket\, Suffolk IP1
+ 4 1QR
+DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270040
+END:VEVENT
+BEGIN:VEVENT
+UID:31272542@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ipswich Wanderers v Dereham Town
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Gbs Stadium\, Gbs Stadium Humber Doucy Lane\, Ipswich\, Suffolk I
  P4 3NR
-DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212797
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31272542
 END:VEVENT
 BEGIN:VEVENT
-UID:31187979@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Felixstowe & Walton United v Ipswich Wanderers
-DTSTART;TZID=Europe/London:20261213T100000
-DTEND;TZID=Europe/London:20261213T114000
-LOCATION:Inspire Suffolk\, Lindbergh Road\, Ipswich\, Suffolk IP3 9QX
-DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187979
+UID:31273519@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ipswich Wanderers v Needham Market
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Gbs Stadium\, Gbs Stadium Humber Doucy Lane\, Ipswich\, Suffolk I
+ P4 3NR
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31273519
 END:VEVENT
 BEGIN:VEVENT
-UID:31230892@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+UID:31278687@touchline-eja-u13
+DTSTAMP:20261220T093714Z
 SUMMARY:Ipswich Wanderers v Woodbridge Town
-DTSTART;TZID=Europe/London:20261220T100000
-DTEND;TZID=Europe/London:20261220T114000
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
 LOCATION:Gbs Stadium\, Gbs Stadium Humber Doucy Lane\, Ipswich\, Suffolk I
  P4 3NR
-DESCRIPTION:U13 Black league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230892
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278687
+END:VEVENT
+BEGIN:VEVENT
+UID:31278695@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ipswich Wanderers v Wroxham
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Gbs Stadium\, Gbs Stadium Humber Doucy Lane\, Ipswich\, Suffolk I
+ P4 3NR
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278695
+END:VEVENT
+BEGIN:VEVENT
+UID:31278700@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Leiston v Ipswich Wanderers
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+LOCATION:Kesgrave High School\, Main Road\, Kesgrave\, Ipswich\, Suffolk I
+ P5 2PB
+DESCRIPTION:U13 Black league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278700
 END:VEVENT
 END:VCALENDAR

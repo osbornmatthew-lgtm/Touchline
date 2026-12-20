@@ -25,51 +25,70 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153441@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:CSM London v Tilbury
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
-  RM16 6DN
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153441
-END:VEVENT
-BEGIN:VEVENT
-UID:31212685@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Tilbury v CSM London
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
-  RM16 6DN
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212685
-END:VEVENT
-BEGIN:VEVENT
-UID:31188141@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Tilbury v Grays Athletic
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
-  RM16 6DN
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188141
-END:VEVENT
-BEGIN:VEVENT
 UID:31231262@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Leigh Ramblers v Tilbury
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;TZID=Europe/London:20261220T140000
+DTEND;TZID=Europe/London:20261220T154000
 LOCATION:The Len Forge Centre\, Eastwoodbury Lane\, Southend-On-Sea SS2 6U
  H
+DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31231262
+END:VEVENT
+BEGIN:VEVENT
+UID:31269948@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Tilbury v Aveley
+DTSTART;TZID=Europe/London:20270117T121500
+DTEND;TZID=Europe/London:20270117T135500
+LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
+  RM16 6DN
+DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269948
+END:VEVENT
+BEGIN:VEVENT
+UID:31270084@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Concord Rangers v Tilbury
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Goals (Southend)\, 224 Chase High School Prittlewell Chase\, West
+ cliff-On-Sea SS0 0RT
 DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31231262
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270084
+END:VEVENT
+BEGIN:VEVENT
+UID:31271824@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Tilbury v Hullbridge Sports
+DTSTART;TZID=Europe/London:20270131T121500
+DTEND;TZID=Europe/London:20270131T135500
+LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
+  RM16 6DN
+DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271824
+END:VEVENT
+BEGIN:VEVENT
+UID:31274923@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Tilbury
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274923
+END:VEVENT
+BEGIN:VEVENT
+UID:31282210@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Tilbury v Leigh Ramblers
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Lakeside Sports Ground\, Arterial Road\, Chafford Hundred\, Grays
+  RM16 6DN
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282210
 END:VEVENT
 END:VCALENDAR

@@ -25,23 +25,58 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31030008@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Haverhill Rovers EJA v Harlow Town
+DTSTART;TZID=Europe/London:20261220T103000
+DTEND;TZID=Europe/London:20261220T121000
+LOCATION:The New Croft\, Chalkstone Way\, Haverhill\, Suffolk CB9 0BW
+DESCRIPTION:U15 Red league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31030008
+END:VEVENT
+BEGIN:VEVENT
+UID:31277655@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:AFC Sudbury v Haverhill Rovers EJA
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:The Elite Travel Stadium\, Brundon Lane\, Sudbury\, Suffolk CO10 
+ 7HN
+DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277655
+END:VEVENT
+BEGIN:VEVENT
 UID:31166931@touchline-eja-u15
-DTSTAMP:20261202T203029Z
+DTSTAMP:20261220T093826Z
 SUMMARY:Haverhill Rovers EJA v Takeley
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:The New Croft\, Chalkstone Way\, Haverhill\, Suffolk CB9 0BW
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31166931
 END:VEVENT
 BEGIN:VEVENT
-UID:31030008@touchline-eja-u15
-DTSTAMP:20261202T203029Z
-SUMMARY:Haverhill Rovers EJA v Harlow Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31277667@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Haverhill Rovers EJA v Stanway Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31030008
+URL:https://fulltime.thefa.com/displayFixture.html?id=31277667
+END:VEVENT
+BEGIN:VEVENT
+UID:31279901@touchline-eja-u15
+DTSTAMP:20261220T093826Z
+SUMMARY:Springfield v Haverhill Rovers EJA
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Chelmer Valley High School\, Court Road\, Broomfield\, Chelmsford
+ \, Essex CM1 7ER
+DESCRIPTION:U15 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31279901
 END:VEVENT
 END:VCALENDAR

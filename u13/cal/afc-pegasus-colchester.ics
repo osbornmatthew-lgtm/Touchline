@@ -25,26 +25,84 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153497@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:AFC Pegasus Colchester v Bowers & Pitsea
-DTSTART;TZID=Europe/London:20261129T143000
-DTEND;TZID=Europe/London:20261129T161000
+UID:31230783@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:AFC Pegasus Colchester v Sudbury Sports
+DTSTART;TZID=Europe/London:20261220T104000
+DTEND;TZID=Europe/London:20261220T122000
 LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
  ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
 DESCRIPTION:U13 Yellow league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153497
+URL:https://fulltime.thefa.com/displayFixture.html?id=31230783
 END:VEVENT
 BEGIN:VEVENT
-UID:31230783@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:AFC Pegasus Colchester v Sudbury Sports
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:31269263@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:AFC Pegasus Colchester v Chelmsford City
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
  ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
 DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
  ull-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230783
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269263
+END:VEVENT
+BEGIN:VEVENT
+UID:31270003@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:AFC Pegasus Colchester v Dunmow Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
+ ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270003
+END:VEVENT
+BEGIN:VEVENT
+UID:31270101@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Witham Town v AFC Pegasus Colchester
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270101
+END:VEVENT
+BEGIN:VEVENT
+UID:31271833@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Takeley v AFC Pegasus Colchester
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
+ rlow\, Essex CM17 9LX
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31271833
+END:VEVENT
+BEGIN:VEVENT
+UID:31274925@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Billericay Town v AFC Pegasus Colchester
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+LOCATION:Billericay Town FC (New Lodge)\, Blunts Wall Road\, Billericay\, 
+ Essex CM12 9SA
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274925
+END:VEVENT
+BEGIN:VEVENT
+UID:31282398@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:AFC Pegasus Colchester v Heybridge Swifts
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+LOCATION:Shrub End Community and Sports Centre\, Shrub End Community and S
+ ports Centre Boadicea Way\, Colchester\, Essex CO2 9BG
+DESCRIPTION:U13 Yellow league. Kick-off time not published yet. Check FA F
+ ull-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282398
 END:VEVENT
 END:VCALENDAR

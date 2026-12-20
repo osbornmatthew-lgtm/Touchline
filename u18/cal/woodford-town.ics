@@ -25,49 +25,58 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31268675@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Ryan Red v Woodford Town
+DTSTART;TZID=Europe/London:20270110T100000
+DTEND;TZID=Europe/London:20270110T114000
+DESCRIPTION:U18 Brown league. Check FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268675
+END:VEVENT
+BEGIN:VEVENT
+UID:31268678@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Woodford Town v Ilford
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Whitbread Sports Ground\, Durham Avenue\, Woodford Green IG8 7NH
+DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268678
+END:VEVENT
+BEGIN:VEVENT
 UID:30811572@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Woodford Town v Norsemen
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:Trinity Catholic High School (Whitbread Sports Ground)\, Whitbrea
- d Sports Ground\, Pavilion Durham Avenue\, Woodford Green IG8 7NJ
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Whitbread Sports Ground\, Durham Avenue\, Woodford Green IG8 7NH
 DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=30811572
 END:VEVENT
 BEGIN:VEVENT
-UID:31165024@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Norsemen v Woodford Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Edmonton Sports and Social Club\, Church Street\, London N9 9HL
+UID:31268682@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Buckhurst Hill v Woodford Town
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Buckhurst Hill Football Club\, Buckhurst Hill Football Club Rodin
+ g Lane\, Buckhurst Hill\, Essex IG9 6BJ
 DESCRIPTION:U18 Brown league. Kick-off time not published yet. Check FA Fu
  ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165024
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268682
 END:VEVENT
 BEGIN:VEVENT
-UID:31186308@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Broomfield Tigers v Woodford Town (Essex Pelly U18 Cup)
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
-LOCATION:Broomfield Football Club\, Mill Lane\, Broomfield\, Chelmsford\, 
- Essex CM1 7BQ
-DESCRIPTION:Essex Pelly U18 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31186308
-END:VEVENT
-BEGIN:VEVENT
-UID:31162685@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Beckenham Town Junior KYL v Woodford Town (London Under 18 Boys Su
- nday Cup)
-DTSTART;TZID=Europe/London:20261206T120000
-DTEND;TZID=Europe/London:20261206T134000
-LOCATION:La Sports \, Br3 3ss
+UID:31275096@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:RC Lens London Red v Woodford Town (London Under 18 Boys Sunday Cu
+ p)
+DTSTART;TZID=Europe/London:20270110T101000
+DTEND;TZID=Europe/London:20270110T115000
+LOCATION:King's House Sports Ground - W4 2sp
 DESCRIPTION:London Under 18 Boys Sunday Cup. Check FA Full-Time for late c
  hanges.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31162685
+URL:https://fulltime.thefa.com/displayFixture.html?id=31275096
 END:VEVENT
 END:VCALENDAR

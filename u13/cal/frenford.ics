@@ -25,55 +25,137 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153411@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Frenford v Cockfosters
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153411
-END:VEVENT
-BEGIN:VEVENT
-UID:31188106@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Hertford Heath v Frenford
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188106
-END:VEVENT
-BEGIN:VEVENT
 UID:31231143@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093714Z
 SUMMARY:Frenford v Cheshunt
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+DESCRIPTION:U13 Green league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31231143
 END:VEVENT
 BEGIN:VEVENT
-UID:31210449@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Frenford v Boxted Lodgers (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Frenford Youth Club\, Jack Carter Centre The Drive\, Ilford IG1 3
- PS
-DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
- FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31210449
+UID:31269885@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Ilford
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269885
 END:VEVENT
 BEGIN:VEVENT
-UID:31210332@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Concord Rangers v Frenford (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31270076@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Wingate & Finchley v Frenford
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270076
+END:VEVENT
+BEGIN:VEVENT
+UID:31274915@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Ryan
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274915
+END:VEVENT
+BEGIN:VEVENT
+UID:31278806@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cockfosters v Frenford
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278806
+END:VEVENT
+BEGIN:VEVENT
+UID:31278831@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Redbridge v Frenford
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278831
+END:VEVENT
+BEGIN:VEVENT
+UID:31282075@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Enfield Borough
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282075
+END:VEVENT
+BEGIN:VEVENT
+UID:31282115@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Enfield Borough v Frenford
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282115
+END:VEVENT
+BEGIN:VEVENT
+UID:31282137@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Cheshunt v Frenford
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+LOCATION:Cheshunt FC (The Stadium)\, Theobalds Lane\, Cheshunt\, Waltham C
+ ross\, Hertfordshire EN8 8RU
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282137
+END:VEVENT
+BEGIN:VEVENT
+UID:31282144@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Hertford Town
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282144
+END:VEVENT
+BEGIN:VEVENT
+UID:31282157@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Frenford v Hornchurch
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282157
+END:VEVENT
+BEGIN:VEVENT
+UID:31282161@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Ryan v Frenford
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+DESCRIPTION:U13 Green league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282161
+END:VEVENT
+BEGIN:VEVENT
+UID:31305262@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Billericay Town v Frenford (Essex Cordell U13 Cup)
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Billericay Town FC (New Lodge)\, Blunts Wall Road\, Billericay\, 
+ Essex CM12 9SA
 DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
  FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31210332
+URL:https://fulltime.thefa.com/displayFixture.html?id=31305262
 END:VEVENT
 END:VCALENDAR

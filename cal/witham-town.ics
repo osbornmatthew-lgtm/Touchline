@@ -25,46 +25,56 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31165535@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Witham Town v Rayleigh Town
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:31270184@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Witham Town v Takeley
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U16 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31165535
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270184
 END:VEVENT
 BEGIN:VEVENT
-UID:31167353@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Takeley v Witham Town
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Mark Hall Sports Centre\, Mark Hall Sport Centre London Road\, Ha
- rlow\, Essex CM17 9LX
+UID:31270217@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Springfield v Witham Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Springfield Hall Park\, Springfield Hall Park\, Car Park Arun Clo
+ se\, Chelmsford\, Essex CM1 7QE
 DESCRIPTION:U16 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167353
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270217
 END:VEVENT
 BEGIN:VEVENT
 UID:31191133@touchline-eja
-DTSTAMP:20261202T203012Z
+DTSTAMP:20261220T093644Z
 SUMMARY:Hornchurch v Witham Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U16 Red league. Kick-off time not published yet. Check FA Full
  -Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31191133
 END:VEVENT
 BEGIN:VEVENT
-UID:31188385@touchline-eja
-DTSTAMP:20261202T203012Z
-SUMMARY:Witham Town v Shooting Stars (Essex Cassels U16 Cup)
-DTSTART;TZID=Europe/London:20261129T133000
-DTEND;TZID=Europe/London:20261129T151000
-LOCATION:Leisure World Tiptree\, Maypole Road\, Tiptree\, Colchester\, Ess
- ex CO5 0EW
-DESCRIPTION:Essex Cassels U16 Cup. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188385
+UID:31030393@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Stanway Rovers v Witham Town
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DESCRIPTION:U16 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31030393
+END:VEVENT
+BEGIN:VEVENT
+UID:31282556@touchline-eja
+DTSTAMP:20261220T093644Z
+SUMMARY:Witham Town v Southend Manor (Essex Cassels U16 Cup)
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Lift New Rickstones\, Conrad Road\, Witham\, Essex CM8 2SD
+DESCRIPTION:Essex Cassels U16 Cup. Kick-off time not published yet. Check 
+ FA Full-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282556
 END:VEVENT
 END:VCALENDAR

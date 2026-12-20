@@ -25,48 +25,120 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153440@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Rayleigh Town v Leigh Ramblers
-DTSTART;TZID=Europe/London:20261129T100000
-DTEND;TZID=Europe/London:20261129T114000
+UID:31231264@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Aveley
+DTSTART;TZID=Europe/London:20261220T110000
+DTEND;TZID=Europe/London:20261220T124000
 LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
  ssex SS6 9DT
 DESCRIPTION:U13 Red league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153440
-END:VEVENT
-BEGIN:VEVENT
-UID:31188139@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Leigh Ramblers v Rayleigh Town
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-LOCATION:The Len Forge Centre\, Eastwoodbury Lane\, Southend-On-Sea SS2 6U
- H
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188139
-END:VEVENT
-BEGIN:VEVENT
-UID:31231264@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Rayleigh Town v Aveley
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
- -Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31231264
 END:VEVENT
 BEGIN:VEVENT
-UID:31211128@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Rayleigh Town v Dunmow Town (Essex Cordell U13 Cup)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31269946@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:May & Baker v Rayleigh Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269946
+END:VEVENT
+BEGIN:VEVENT
+UID:31270086@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Hullbridge Sports v Rayleigh Town
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270086
+END:VEVENT
+BEGIN:VEVENT
+UID:31274923@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Tilbury
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274923
+END:VEVENT
+BEGIN:VEVENT
+UID:31282201@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Grays Athletic
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282201
+END:VEVENT
+BEGIN:VEVENT
+UID:31282208@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:CSM London v Rayleigh Town
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+LOCATION:Leisure United Parsloes Park\, Parsloes Park Terrace Walk\, Dagen
+ ham RM9 5PU
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282208
+END:VEVENT
+BEGIN:VEVENT
+UID:31282216@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Southend Manor v Rayleigh Town
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282216
+END:VEVENT
+BEGIN:VEVENT
+UID:31282384@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Concord Rangers
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282384
+END:VEVENT
+BEGIN:VEVENT
+UID:31282389@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Hullbridge Sports
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282389
+END:VEVENT
+BEGIN:VEVENT
+UID:31282391@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Southend Manor
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+DESCRIPTION:U13 Red league. Kick-off time not published yet. Check FA Full
+ -Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31282391
+END:VEVENT
+BEGIN:VEVENT
+UID:31264750@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Rayleigh Town v Benfleet (Essex Cordell U13 Cup)
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 LOCATION:Rayleigh Town Sports and Social Club\, London Road\, Rayleigh\, E
  ssex SS6 9DT
 DESCRIPTION:Essex Cordell U13 Cup. Kick-off time not published yet. Check 
  FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211128
+URL:https://fulltime.thefa.com/displayFixture.html?id=31264750
 END:VEVENT
 END:VCALENDAR

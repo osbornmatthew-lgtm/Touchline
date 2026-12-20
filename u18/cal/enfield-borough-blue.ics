@@ -25,38 +25,48 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167587@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+UID:31268687@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Enfield Borough (Blue) v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
+ d EN3 5HA
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268687
+END:VEVENT
+BEGIN:VEVENT
+UID:31268691@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Wingate & Finchley v Enfield Borough (Blue)
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:The Football Pad\, Barnet Lane\, Barnet EN5 2DN
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268691
+END:VEVENT
+BEGIN:VEVENT
+UID:31268694@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Harpenden Town v Enfield Borough (Blue)
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+LOCATION:Harpenden Town Football Club\, Amenbury Lane\, Harpenden\, Hertfo
+ rdshire AL5 2EF
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268694
+END:VEVENT
+BEGIN:VEVENT
+UID:31268696@touchline-eja-u18
+DTSTAMP:20261220T093856Z
 SUMMARY:Broadfields United Sundays v Enfield Borough (Blue)
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
- d EN3 5HA
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
 DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167587
-END:VEVENT
-BEGIN:VEVENT
-UID:31191156@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Enfield Borough (Blue) v Ware U17
-DTSTART;TZID=Europe/London:20261213T121500
-DTEND;TZID=Europe/London:20261213T135500
-LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
- d EN3 5HA
-DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191156
-END:VEVENT
-BEGIN:VEVENT
-UID:31229705@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Enfield Borough (Blue) v Cheshunt Ambers
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-LOCATION:Capital City College (Enfield Centre)\, 73 Hertford Road\, Enfiel
- d EN3 5HA
-DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31229705
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268696
 END:VEVENT
 END:VCALENDAR

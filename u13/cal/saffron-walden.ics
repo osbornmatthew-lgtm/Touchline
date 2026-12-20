@@ -25,45 +25,77 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31153374@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+UID:31269171@touchline-eja-u13
+DTSTAMP:20261220T093714Z
 SUMMARY:St Ives Town v Saffron Walden
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31153374
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269171
 END:VEVENT
 BEGIN:VEVENT
-UID:31212822@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Haverhill Rovers EJA v Saffron Walden
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:31269821@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Soham Town Rangers v Saffron Walden
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Soham Village College\, Sand Street\, Soham\, Ely\, Cambridgeshir
+ e CB7 5AA
 DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31212822
+URL:https://fulltime.thefa.com/displayFixture.html?id=31269821
 END:VEVENT
 BEGIN:VEVENT
-UID:31188000@touchline-eja-u13
-DTSTAMP:20261123T081410Z
-SUMMARY:Saffron Walden v Soham Town Rangers
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:31270057@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Saffron Walden v Godmanchester Rovers
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31188000
+URL:https://fulltime.thefa.com/displayFixture.html?id=31270057
 END:VEVENT
 BEGIN:VEVENT
-UID:31230939@touchline-eja-u13
-DTSTAMP:20261123T081410Z
+UID:31274904@touchline-eja-u13
+DTSTAMP:20261220T093714Z
 SUMMARY:Cambridge City v Saffron Walden
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
 LOCATION:Cambridge City Football Club\, Cambridge City Football Club West 
  Way\, Sawston\, Cambridgeshire CB22 3FG
 DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
  l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31230939
+URL:https://fulltime.thefa.com/displayFixture.html?id=31274904
+END:VEVENT
+BEGIN:VEVENT
+UID:31278706@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Godmanchester Rovers v Saffron Walden
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278706
+END:VEVENT
+BEGIN:VEVENT
+UID:31278708@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Saffron Walden v St Ives Town
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278708
+END:VEVENT
+BEGIN:VEVENT
+UID:31278719@touchline-eja-u13
+DTSTAMP:20261220T093714Z
+SUMMARY:Saffron Walden v Eynesbury Rovers
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DESCRIPTION:U13 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278719
 END:VEVENT
 END:VCALENDAR

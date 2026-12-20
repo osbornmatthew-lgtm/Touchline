@@ -25,43 +25,32 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31187253@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Leighton Town v Yaxley
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31187253
-END:VEVENT
-BEGIN:VEVENT
-UID:31211119@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Leighton Town v LGCE
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31211119
-END:VEVENT
-BEGIN:VEVENT
 UID:31230462@touchline-eja-u14
-DTSTAMP:20261202T103145Z
+DTSTAMP:20261220T093749Z
 SUMMARY:Netherton United v Leighton Town
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
- ll-Time for late changes.
+DTSTART;TZID=Europe/London:20261220T100000
+DTEND;TZID=Europe/London:20261220T114000
+DESCRIPTION:U14 Brown league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31230462
 END:VEVENT
 BEGIN:VEVENT
-UID:31066643@touchline-eja-u14
-DTSTAMP:20261202T103145Z
-SUMMARY:Elstow Abbey v Leighton Town (Under 14 Youth Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T121000
+UID:31278167@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Leighton Town v LGCE
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DESCRIPTION:U14 Brown league. Kick-off time not published yet. Check FA Fu
+ ll-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31278167
+END:VEVENT
+BEGIN:VEVENT
+UID:31246763@touchline-eja-u14
+DTSTAMP:20261220T093749Z
+SUMMARY:Kempston v Leighton Town (Under 14 Youth Challenge Cup)
+DTSTART;TZID=Europe/London:20270117T103000
+DTEND;TZID=Europe/London:20270117T121000
 DESCRIPTION:Under 14 Youth Challenge Cup. Check FA Full-Time for late chan
  ges.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31066643
+URL:https://fulltime.thefa.com/displayFixture.html?id=31246763
 END:VEVENT
 END:VCALENDAR

@@ -25,31 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31167588@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hemel Hempstead Town U17 v London Lions
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
- ordshire HP2 4HW
-DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
- l-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31167588
-END:VEVENT
-BEGIN:VEVENT
-UID:31191157@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Hemel Hempstead Town U17 v Edgware & Kingsbury
-DTSTART;TZID=Europe/London:20261213T133000
-DTEND;TZID=Europe/London:20261213T151000
-LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
- ordshire HP2 4HW
-DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=31191157
-END:VEVENT
-BEGIN:VEVENT
 UID:31229707@touchline-eja-u18
-DTSTAMP:20261123T081410Z
+DTSTAMP:20261220T093856Z
 SUMMARY:Hemel Hempstead Town U17 v Broadfields United Sundays
 DTSTART;TZID=Europe/London:20261220T133000
 DTEND;TZID=Europe/London:20261220T151000
@@ -59,14 +36,59 @@ DESCRIPTION:U18 Blue league. Check FA Full-Time for late changes.
 URL:https://fulltime.thefa.com/displayFixture.html?id=31229707
 END:VEVENT
 BEGIN:VEVENT
-UID:30183700@touchline-eja-u18
-DTSTAMP:20261123T081410Z
-SUMMARY:Cheshunt Ambers v Hemel Hempstead Town U17 (Hertfordshire FA U18 B
- oys Challenge Cup)
-DTSTART;TZID=Europe/London:20261129T120000
-DTEND;TZID=Europe/London:20261129T134000
-DESCRIPTION:Hertfordshire FA U18 Boys Challenge Cup. Check FA Full-Time fo
- r late changes.
-URL:https://fulltime.thefa.com/displayFixture.html?id=30183700
+UID:31268688@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hemel Hempstead Town U17 v London Lions
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
+ ordshire HP2 4HW
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268688
+END:VEVENT
+BEGIN:VEVENT
+UID:31268690@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hemel Hempstead Town U17 v Harpenden Town
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
+ ordshire HP2 4HW
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268690
+END:VEVENT
+BEGIN:VEVENT
+UID:31268695@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Welwyn Garden City U17 v Hemel Hempstead Town U17
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268695
+END:VEVENT
+BEGIN:VEVENT
+UID:31268697@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Hemel Hempstead Town U17 v Welwyn Garden City U17
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+LOCATION:Hemel Hempstead Town FC\, Vauxhall Road\, Hemel Hempstead\, Hertf
+ ordshire HP2 4HW
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=31268697
+END:VEVENT
+BEGIN:VEVENT
+UID:30983759@touchline-eja-u18
+DTSTAMP:20261220T093856Z
+SUMMARY:Broadfields United Sundays v Hemel Hempstead Town U17
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DESCRIPTION:U18 Blue league. Kick-off time not published yet. Check FA Ful
+ l-Time for late changes.
+URL:https://fulltime.thefa.com/displayFixture.html?id=30983759
 END:VEVENT
 END:VCALENDAR
